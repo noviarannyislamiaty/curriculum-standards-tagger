@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn>=1.5
+scipy
+matplotlib
+fastapi
+httpx
+pydantic>=2
+openpyxl
+pytest
+uvicorn  # optional, only to serve the API

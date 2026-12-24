@@ -1,0 +1,27 @@
+{
+  "text": "A bicycle wheel has a diameter of 60 cm. How far does the bike travel in one full turn of the wheel? Use π ≈ 3.14.",
+  "objective": "M7.G.1",
+  "objective_confidence": 0.874,
+  "objective_top_k": [
+    {
+      "code": "M7.G.1",
+      "score": 0.874
+    },
+    {
+      "code": "M8.EE.2",
+      "score": 0.005
+    },
+    {
+      "code": "S8.ES.1",
+      "score": 0.0043
+    }
+  ],
+  "bloom": "Apply",
+  "bloom_confidence": 0.8267,
+  "bloom_verb": "use",
+  "difficulty": "medium",
+  "difficulty_score": 0.7256,
+  "needs_review": false,
+  "review_reasons": [],
+  "question_id": null
+}

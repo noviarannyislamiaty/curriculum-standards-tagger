@@ -1,0 +1,669 @@
+{
+  "framework": "Quillmark Learning Press - House Learning Objectives (fictional demo)",
+  "version": "1.0",
+  "note": "Original generic objectives written for this portfolio demo; not copied from any official standard.",
+  "objectives": [
+    {
+      "code": "M6.NS.1",
+      "grade": 6,
+      "subject": "Math",
+      "domain": "Number Sense",
+      "title": "Divide fractions by fractions",
+      "description": "Compute quotients of fractions and explain division of fractions using models and reciprocals.",
+      "keywords": [
+        "fraction",
+        "divide",
+        "reciprocal",
+        "quotient",
+        "numerator",
+        "denominator"
+      ]
+    },
+    {
+      "code": "M6.NS.2",
+      "grade": 6,
+      "subject": "Math",
+      "domain": "Number Sense",
+      "title": "Greatest common factor and least common multiple",
+      "description": "Find the greatest common factor and least common multiple of whole numbers and use them to solve problems.",
+      "keywords": [
+        "factor",
+        "multiple",
+        "gcf",
+        "lcm",
+        "common",
+        "prime factorization"
+      ]
+    },
+    {
+      "code": "M6.RP.1",
+      "grade": 6,
+      "subject": "Math",
+      "domain": "Ratios & Proportions",
+      "title": "Ratios and unit rates",
+      "description": "Describe relationships between two quantities with ratio language and compute unit rates such as price per item.",
+      "keywords": [
+        "ratio",
+        "unit rate",
+        "per",
+        "rate",
+        "price per",
+        "equivalent ratios"
+      ]
+    },
+    {
+      "code": "M6.EE.1",
+      "grade": 6,
+      "subject": "Math",
+      "domain": "Expressions & Equations",
+      "title": "Evaluate expressions with exponents",
+      "description": "Write and evaluate numerical expressions that involve whole-number exponents and the order of operations.",
+      "keywords": [
+        "exponent",
+        "power",
+        "order of operations",
+        "evaluate",
+        "base",
+        "squared"
+      ]
+    },
+    {
+      "code": "M6.EE.2",
+      "grade": 6,
+      "subject": "Math",
+      "domain": "Expressions & Equations",
+      "title": "Solve one-step equations",
+      "description": "Solve one-step equations of the form x + p = q and px = q with nonnegative rational numbers.",
+      "keywords": [
+        "equation",
+        "solve",
+        "variable",
+        "one-step",
+        "inverse operation",
+        "unknown"
+      ]
+    },
+    {
+      "code": "M6.G.1",
+      "grade": 6,
+      "subject": "Math",
+      "domain": "Geometry",
+      "title": "Area of triangles and polygons",
+      "description": "Find the area of triangles, special quadrilaterals and composite polygons by decomposing them into simpler shapes.",
+      "keywords": [
+        "area",
+        "triangle",
+        "polygon",
+        "base",
+        "height",
+        "square units",
+        "trapezoid",
+        "parallelogram"
+      ]
+    },
+    {
+      "code": "M6.SP.1",
+      "grade": 6,
+      "subject": "Math",
+      "domain": "Statistics & Probability",
+      "title": "Measures of center and spread",
+      "description": "Summarize a numerical data set using mean, median, mode and range and decide which measure best describes it.",
+      "keywords": [
+        "mean",
+        "median",
+        "mode",
+        "range",
+        "data set",
+        "average",
+        "outlier"
+      ]
+    },
+    {
+      "code": "M7.RP.1",
+      "grade": 7,
+      "subject": "Math",
+      "domain": "Ratios & Proportions",
+      "title": "Proportional relationships",
+      "description": "Recognize proportional relationships in tables, graphs and equations and identify the constant of proportionality.",
+      "keywords": [
+        "proportional",
+        "constant of proportionality",
+        "y = kx",
+        "origin",
+        "table",
+        "directly proportional"
+      ]
+    },
+    {
+      "code": "M7.RP.2",
+      "grade": 7,
+      "subject": "Math",
+      "domain": "Ratios & Proportions",
+      "title": "Percent problems",
+      "description": "Use proportional reasoning to solve multistep percent problems including discounts, tax, tips and percent change.",
+      "keywords": [
+        "percent",
+        "discount",
+        "tax",
+        "tip",
+        "percent change",
+        "sale price",
+        "%"
+      ]
+    },
+    {
+      "code": "M7.NS.1",
+      "grade": 7,
+      "subject": "Math",
+      "domain": "Number Sense",
+      "title": "Operations with integers",
+      "description": "Add, subtract, multiply and divide positive and negative integers and interpret them in real-world contexts.",
+      "keywords": [
+        "integer",
+        "negative",
+        "positive",
+        "absolute value",
+        "number line",
+        "opposite"
+      ]
+    },
+    {
+      "code": "M7.EE.1",
+      "grade": 7,
+      "subject": "Math",
+      "domain": "Expressions & Equations",
+      "title": "Two-step equations and inequalities",
+      "description": "Write and solve two-step equations and inequalities of the form px + q = r and px + q > r and graph inequality solutions.",
+      "keywords": [
+        "two-step",
+        "inequality",
+        "equation",
+        "solve",
+        "graph the solution",
+        "greater than"
+      ]
+    },
+    {
+      "code": "M7.G.1",
+      "grade": 7,
+      "subject": "Math",
+      "domain": "Geometry",
+      "title": "Circumference and area of circles",
+      "description": "Use formulas for the circumference and area of a circle and relate radius, diameter and pi.",
+      "keywords": [
+        "circle",
+        "radius",
+        "diameter",
+        "circumference",
+        "pi",
+        "π"
+      ]
+    },
+    {
+      "code": "M7.SP.1",
+      "grade": 7,
+      "subject": "Math",
+      "domain": "Statistics & Probability",
+      "title": "Probability of simple events",
+      "description": "Express the likelihood of simple and compound events as a number between 0 and 1 and compare experimental and theoretical probability.",
+      "keywords": [
+        "probability",
+        "outcome",
+        "event",
+        "likely",
+        "spinner",
+        "random",
+        "experimental"
+      ]
+    },
+    {
+      "code": "M8.EE.1",
+      "grade": 8,
+      "subject": "Math",
+      "domain": "Expressions & Equations",
+      "title": "Integer exponents and scientific notation",
+      "description": "Apply properties of integer exponents and use scientific notation to express and compare very large and very small quantities.",
+      "keywords": [
+        "scientific notation",
+        "exponent",
+        "power of 10",
+        "× 10",
+        "negative exponent"
+      ]
+    },
+    {
+      "code": "M8.EE.2",
+      "grade": 8,
+      "subject": "Math",
+      "domain": "Expressions & Equations",
+      "title": "Linear equations in one variable",
+      "description": "Solve linear equations with variables on both sides, including equations with one, none or infinitely many solutions.",
+      "keywords": [
+        "linear equation",
+        "variables on both sides",
+        "infinitely many solutions",
+        "no solution",
+        "distribute"
+      ]
+    },
+    {
+      "code": "M8.F.1",
+      "grade": 8,
+      "subject": "Math",
+      "domain": "Functions",
+      "title": "Slope and linear functions",
+      "description": "Interpret the slope and y-intercept of a linear function and compute slope as rate of change from two points.",
+      "keywords": [
+        "slope",
+        "y-intercept",
+        "rate of change",
+        "linear function",
+        "y = mx + b",
+        "rise over run"
+      ]
+    },
+    {
+      "code": "M8.G.1",
+      "grade": 8,
+      "subject": "Math",
+      "domain": "Geometry",
+      "title": "Pythagorean theorem",
+      "description": "Use the Pythagorean theorem to find unknown side lengths in right triangles and distances between points.",
+      "keywords": [
+        "pythagorean",
+        "right triangle",
+        "hypotenuse",
+        "leg",
+        "a^2 + b^2 = c^2",
+        "distance"
+      ]
+    },
+    {
+      "code": "M8.G.2",
+      "grade": 8,
+      "subject": "Math",
+      "domain": "Geometry",
+      "title": "Volume of cylinders, cones and spheres",
+      "description": "Apply volume formulas for cylinders, cones and spheres to solve real-world and mathematical problems.",
+      "keywords": [
+        "volume",
+        "cylinder",
+        "cone",
+        "sphere",
+        "cubic units",
+        "radius"
+      ]
+    },
+    {
+      "code": "M8.SP.1",
+      "grade": 8,
+      "subject": "Math",
+      "domain": "Statistics & Probability",
+      "title": "Scatter plots and lines of fit",
+      "description": "Construct and interpret scatter plots for bivariate data, describe association and use a line of fit to make predictions.",
+      "keywords": [
+        "scatter plot",
+        "line of fit",
+        "association",
+        "correlation",
+        "bivariate",
+        "trend"
+      ]
+    },
+    {
+      "code": "M9.A.1",
+      "grade": 9,
+      "subject": "Math",
+      "domain": "Algebra",
+      "title": "Systems of linear equations",
+      "description": "Solve systems of two linear equations by graphing, substitution and elimination and interpret the solution.",
+      "keywords": [
+        "system of equations",
+        "substitution",
+        "elimination",
+        "intersection",
+        "two equations"
+      ]
+    },
+    {
+      "code": "M9.A.2",
+      "grade": 9,
+      "subject": "Math",
+      "domain": "Algebra",
+      "title": "Factoring quadratic expressions",
+      "description": "Factor quadratic expressions, including greatest common factor and difference of squares, and use factors to find zeros.",
+      "keywords": [
+        "quadratic",
+        "factor",
+        "trinomial",
+        "difference of squares",
+        "zeros",
+        "x^2"
+      ]
+    },
+    {
+      "code": "M9.F.1",
+      "grade": 9,
+      "subject": "Math",
+      "domain": "Functions",
+      "title": "Exponential growth and decay",
+      "description": "Model situations with exponential growth or decay functions and distinguish them from linear change.",
+      "keywords": [
+        "exponential",
+        "growth",
+        "decay",
+        "growth factor",
+        "half-life",
+        "compound"
+      ]
+    },
+    {
+      "code": "S6.PS.1",
+      "grade": 6,
+      "subject": "Science",
+      "domain": "Physical Science",
+      "title": "Particle model of matter",
+      "description": "Use a particle model to explain states of matter and how adding or removing thermal energy causes changes of state.",
+      "keywords": [
+        "particle",
+        "solid",
+        "liquid",
+        "gas",
+        "melting",
+        "state of matter",
+        "thermal energy",
+        "boiling"
+      ]
+    },
+    {
+      "code": "S6.LS.1",
+      "grade": 6,
+      "subject": "Science",
+      "domain": "Life Science",
+      "title": "Cells as the basic unit of life",
+      "description": "Explain that living things are made of cells and compare structures and functions of plant and animal cells.",
+      "keywords": [
+        "cell",
+        "nucleus",
+        "membrane",
+        "organelle",
+        "chloroplast",
+        "cell wall",
+        "microscope"
+      ]
+    },
+    {
+      "code": "S6.ES.1",
+      "grade": 6,
+      "subject": "Science",
+      "domain": "Earth Science",
+      "title": "The water cycle",
+      "description": "Describe how water moves among land, oceans and atmosphere through evaporation, condensation, precipitation and runoff driven by the sun.",
+      "keywords": [
+        "water cycle",
+        "evaporation",
+        "condensation",
+        "precipitation",
+        "runoff",
+        "groundwater"
+      ]
+    },
+    {
+      "code": "S6.ES.2",
+      "grade": 6,
+      "subject": "Science",
+      "domain": "Earth Science",
+      "title": "Weather and air masses",
+      "description": "Relate changes in weather to the movement and interaction of air masses, fronts and air pressure.",
+      "keywords": [
+        "weather",
+        "air mass",
+        "front",
+        "air pressure",
+        "humidity",
+        "forecast",
+        "barometer"
+      ]
+    },
+    {
+      "code": "S7.PS.1",
+      "grade": 7,
+      "subject": "Science",
+      "domain": "Physical Science",
+      "title": "Chemical reactions and conservation of mass",
+      "description": "Identify evidence of chemical reactions and use the conservation of mass to reason about reactants and products.",
+      "keywords": [
+        "chemical reaction",
+        "reactant",
+        "product",
+        "conservation of mass",
+        "precipitate",
+        "gas produced"
+      ]
+    },
+    {
+      "code": "S7.LS.1",
+      "grade": 7,
+      "subject": "Science",
+      "domain": "Life Science",
+      "title": "Photosynthesis and cellular respiration",
+      "description": "Explain how photosynthesis stores energy in sugar and how cellular respiration releases that energy for cells.",
+      "keywords": [
+        "photosynthesis",
+        "cellular respiration",
+        "glucose",
+        "carbon dioxide",
+        "oxygen",
+        "chloroplast",
+        "mitochondria"
+      ]
+    },
+    {
+      "code": "S7.LS.2",
+      "grade": 7,
+      "subject": "Science",
+      "domain": "Life Science",
+      "title": "Food webs and energy flow in ecosystems",
+      "description": "Model the flow of energy and cycling of matter through producers, consumers and decomposers in a food web.",
+      "keywords": [
+        "food web",
+        "food chain",
+        "producer",
+        "consumer",
+        "decomposer",
+        "ecosystem",
+        "energy pyramid"
+      ]
+    },
+    {
+      "code": "S7.ES.1",
+      "grade": 7,
+      "subject": "Science",
+      "domain": "Earth Science",
+      "title": "Plate tectonics and the rock cycle",
+      "description": "Explain how plate motions shape landforms and drive the rock cycle that forms igneous, sedimentary and metamorphic rock.",
+      "keywords": [
+        "plate tectonics",
+        "rock cycle",
+        "igneous",
+        "sedimentary",
+        "metamorphic",
+        "earthquake",
+        "volcano",
+        "plate boundary"
+      ]
+    },
+    {
+      "code": "S8.PS.1",
+      "grade": 8,
+      "subject": "Science",
+      "domain": "Physical Science",
+      "title": "Forces and Newton's laws",
+      "description": "Use Newton's laws to relate net force, mass and acceleration and predict changes in motion.",
+      "keywords": [
+        "force",
+        "net force",
+        "acceleration",
+        "mass",
+        "newton",
+        "F = ma",
+        "friction",
+        "inertia"
+      ]
+    },
+    {
+      "code": "S8.PS.2",
+      "grade": 8,
+      "subject": "Science",
+      "domain": "Physical Science",
+      "title": "Kinetic and potential energy",
+      "description": "Describe how kinetic energy depends on mass and speed, how gravitational potential energy depends on height, and how energy transforms.",
+      "keywords": [
+        "kinetic energy",
+        "potential energy",
+        "energy transformation",
+        "joule",
+        "speed",
+        "height"
+      ]
+    },
+    {
+      "code": "S8.PS.3",
+      "grade": 8,
+      "subject": "Science",
+      "domain": "Physical Science",
+      "title": "Wave properties",
+      "description": "Describe waves using amplitude, wavelength and frequency and relate wave speed to frequency and wavelength.",
+      "keywords": [
+        "wave",
+        "frequency",
+        "wavelength",
+        "amplitude",
+        "hertz",
+        "wave speed",
+        "sound"
+      ]
+    },
+    {
+      "code": "S8.LS.1",
+      "grade": 8,
+      "subject": "Science",
+      "domain": "Life Science",
+      "title": "Genetics and inheritance",
+      "description": "Use Punnett squares and the ideas of dominant and recessive alleles to predict inherited traits.",
+      "keywords": [
+        "gene",
+        "allele",
+        "dominant",
+        "recessive",
+        "punnett square",
+        "genotype",
+        "phenotype",
+        "heredity"
+      ]
+    },
+    {
+      "code": "S8.ES.1",
+      "grade": 8,
+      "subject": "Science",
+      "domain": "Earth Science",
+      "title": "Earth, moon and solar system",
+      "description": "Use models of the Earth-sun-moon system to explain moon phases, eclipses, seasons and the role of gravity in orbits.",
+      "keywords": [
+        "moon phase",
+        "eclipse",
+        "orbit",
+        "gravity",
+        "season",
+        "solar system",
+        "tilt"
+      ]
+    },
+    {
+      "code": "S9.PS.1",
+      "grade": 9,
+      "subject": "Science",
+      "domain": "Physical Science",
+      "title": "Atomic structure and the periodic table",
+      "description": "Relate protons, neutrons and electrons to atomic number and mass and use periodic table patterns to predict properties.",
+      "keywords": [
+        "atom",
+        "proton",
+        "neutron",
+        "electron",
+        "atomic number",
+        "periodic table",
+        "isotope",
+        "valence"
+      ]
+    },
+    {
+      "code": "S9.PS.2",
+      "grade": 9,
+      "subject": "Science",
+      "domain": "Physical Science",
+      "title": "Electric circuits",
+      "description": "Analyze series and parallel circuits and apply Ohm's law relating voltage, current and resistance.",
+      "keywords": [
+        "circuit",
+        "voltage",
+        "current",
+        "resistance",
+        "ohm",
+        "series",
+        "parallel",
+        "V = IR"
+      ]
+    },
+    {
+      "code": "S9.PS.3",
+      "grade": 9,
+      "subject": "Science",
+      "domain": "Physical Science",
+      "title": "Density",
+      "description": "Calculate density from mass and volume and use density to predict whether objects sink or float.",
+      "keywords": [
+        "density",
+        "mass",
+        "volume",
+        "float",
+        "sink",
+        "g/cm^3",
+        "displacement"
+      ]
+    },
+    {
+      "code": "S9.LS.1",
+      "grade": 9,
+      "subject": "Science",
+      "domain": "Life Science",
+      "title": "Natural selection and adaptation",
+      "description": "Explain how variation, inheritance and differential survival lead to natural selection and adaptation over generations.",
+      "keywords": [
+        "natural selection",
+        "adaptation",
+        "variation",
+        "evolution",
+        "survival",
+        "generation",
+        "trait"
+      ]
+    },
+    {
+      "code": "S9.ES.1",
+      "grade": 9,
+      "subject": "Science",
+      "domain": "Earth Science",
+      "title": "Greenhouse effect and human impact on climate",
+      "description": "Explain the greenhouse effect and evaluate how human activities change atmospheric carbon dioxide and global temperature.",
+      "keywords": [
+        "greenhouse effect",
+        "carbon dioxide",
+        "climate change",
+        "global temperature",
+        "fossil fuel",
+        "emissions"
+      ]
+    }
+  ]
+}

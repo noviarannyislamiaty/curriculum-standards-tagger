@@ -1,0 +1,7 @@
+question_id,text,pred_objective,objective_confidence,top_k,pred_bloom,bloom_confidence,bloom_verb,pred_difficulty,difficulty_score,needs_review,review_reasons
+NEW1,A smoothie recipe uses 3 cups of yogurt for every 2 cups of fruit. How much fruit goes with 9 cups of yogurt?,M8.SP.1,0.0369,M8.SP.1 (0.04); S7.LS.2 (0.04); M6.NS.1 (0.04),Apply,0.9004,how much,medium,0.5971,True,"low_objective_confidence, ambiguous_objective, retrieval_classifier_disagree"
+NEW2,Why does a metal spoon feel colder than a wooden spoon at the same temperature?,M6.RP.1,0.0738,M6.RP.1 (0.07); M7.NS.1 (0.07); S9.ES.1 (0.03),Apply,0.2418,,medium,0.4617,True,"low_objective_confidence, ambiguous_objective, low_bloom_confidence, retrieval_classifier_disagree"
+NEW3,"Invent a board game that teaches players how to add negative numbers, and write its rules.",M7.NS.1,0.4761,M7.NS.1 (0.48); M8.EE.1 (0.03); M6.NS.2 (0.02),Create,0.7837,invent,hard,0.9031,False,
+NEW4,"A student says the slope between (2, 3) and (6, 11) is 1/2. Is the student right? Justify.",M8.F.1,0.5166,M8.F.1 (0.52); M6.NS.1 (0.03); M8.G.1 (0.02),Evaluate,0.8332,justify,hard,0.8027,False,
+NEW5,Name the organelle where cellular respiration happens.,S7.LS.1,0.7503,S7.LS.1 (0.75); S6.LS.1 (0.06); M7.G.1 (0.02),Remember,0.9521,name,easy,0.0159,False,
+NEW6,Estimate how many litres of water a leaky tap wastes in a week if it drips 2 mL every second.,S6.ES.1,0.0803,S6.ES.1 (0.08); M6.NS.1 (0.04); S8.LS.1 (0.03),Apply,0.9368,estimate,medium,0.4389,True,"low_objective_confidence, ambiguous_objective"

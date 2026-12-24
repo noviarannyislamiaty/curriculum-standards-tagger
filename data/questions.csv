@@ -1,0 +1,673 @@
+question_id,text,subject,grade,objective,bloom,steps,difficulty_score,legacy_tag,label_noise,difficulty
+Q0001,What is meant by quotient of fractions?,Math,6,M6.NS.1,Remember,1,1.102,,False,easy
+Q0002,What is meant by denominator?,Math,6,M6.NS.1,Remember,1,1.24,,False,easy
+Q0003,Which term describes the following: a quotient of fractions can be larger than the dividend?,Math,6,M6.NS.1,Remember,1,0.899,M6.NS.1,False,easy
+Q0004,Define the term 'numerator'.,Math,6,M6.NS.1,Remember,1,0.973,M6.NS.1,False,easy
+Q0005,Why is it true that dividing by a fraction is the same as multiplying by its reciprocal? Explain.,Math,6,M6.NS.1,Understand,1,2.165,,False,easy
+Q0006,Describe the steps and find the answer: A ribbon is 6 1/2 meters long. How many pieces of length 3/4 meter can be cut from it?,Math,6,M6.NS.1,Apply,3,2.493,NS.1,False,medium
+Q0007,A ribbon is 6 1/2 meters long. How many pieces of length 3/4 meter can be cut from it? Show your work.,Math,6,M6.NS.1,Apply,3,3.464,,False,medium
+Q0008,Describe the steps and find the answer: Compute 3/6 ÷ 2/9 and write the quotient in simplest form.,Math,6,M6.NS.1,Apply,2,2.999,m6.ns.1,False,medium
+Q0009,Which information in this problem is not needed? A ribbon is 2 1/2 meters long. How many pieces of length 3/4 meter can be cut from it?,Math,6,M6.NS.1,Analyze,5,5.347,m6.ns.1,False,hard
+Q0010,Which information in this problem is not needed? Compute 1/2 ÷ 2/7 and write the quotient in simplest form.,Math,6,M6.NS.1,Evaluate,4,4.232,M7.RP.2,True,hard
+Q0011,Decide whether this conclusion is valid and argue your position: dividing two fractions always gives a smaller number.,Math,6,M6.NS.1,Evaluate,3,4.215,Gr6 divide,False,hard
+Q0012,Which term describes the following: the least common multiple is the smallest number both numbers divide into?,Math,6,M6.NS.2,Remember,1,0.436,Gr6 greatest,False,easy
+Q0013,"What happens to least common multiple in this situation, and why? Find the greatest common factor of 18 and 32.",Math,6,M6.NS.2,Remember,3,3.292,M6.NS.2,True,medium
+Q0014,Give an example that illustrates common multiple.,Math,6,M6.NS.2,Understand,1,1.448,,False,easy
+Q0015,Interpret this statement for a younger student: 'the least common multiple is the smallest number both numbers divide into'.,Math,6,M6.NS.2,Understand,1,1.485,M6.NS.2,False,easy
+Q0016,Which statement best describes least common multiple? Explain your choice.,Math,6,M6.NS.2,Understand,1,1.876,,False,easy
+Q0017,"Use what you know about greatest common factor and least common multiple to solve: Buses leave every 8 minutes and trams every 9 minutes. If both leave now, after how many minutes do they next leave together (least common multiple)?",Math,6,M6.NS.2,Apply,3,3.435,M6.NS.2,False,medium
+Q0018,"Explain how you would solve this, then solve it: Find the greatest common factor of 36 and 12.",Math,6,M6.NS.2,Apply,2,2.356,m6.ns.2,False,medium
+Q0019,"During a school fair, describe the steps and find the answer: Find the greatest common factor of 36 and 28.",Math,6,M6.NS.2,Apply,2,2.004,M6.NS.2,False,easy
+Q0020,Use what you know about greatest common factor and least common multiple to solve: Find the greatest common factor of 36 and 12.,Math,6,M6.NS.2,Apply,2,3.005,NS.2,False,medium
+Q0021,"Describe the steps and find the answer: Buses leave every 12 minutes and trams every 9 minutes. If both leave now, after how many minutes do they next leave together (least common multiple)?",Math,6,M6.NS.2,Apply,3,3.254,M8.G.1,False,medium
+Q0022,Use what you know about greatest common factor and least common multiple to solve: Find the greatest common factor of 36 and 28.,Math,6,M6.NS.2,Apply,2,3.313,,False,medium
+Q0023,Find the greatest common factor of 18 and 12.,Math,6,M6.NS.2,Apply,2,3.015,M6.NS.2,False,medium
+Q0024,"Use what you know about greatest common factor and least common multiple to solve: Buses leave every 8 minutes and trams every 16 minutes. If both leave now, after how many minutes do they next leave together (least common multiple)?",Math,6,M6.NS.2,Apply,3,3.744,M6.NS.2,False,medium
+Q0025,"Explain how you would solve this, then solve it: Find the greatest common factor of 12 and 24.",Math,6,M6.NS.2,Apply,2,2.759,m6.ns.2,False,medium
+Q0026,"Describe the steps and find the answer: Buses leave every 10 minutes and trams every 9 minutes. If both leave now, after how many minutes do they next leave together (least common multiple)?",Math,6,M6.NS.2,Understand,3,2.388,M7.NS.1,True,medium
+Q0027,"Explain why the answer to ""Find the greatest common factor of 42 and 28."" would change if one of the numbers were doubled.",Math,6,M6.NS.2,Analyze,4,3.717,M6.NS.2,False,medium
+Q0028,"Organize the following ideas into a diagram that shows how they connect: least common multiple, greatest common factor, greatest common factor and least common multiple.",Math,6,M6.NS.2,Analyze,2,3.567,M6.NS.2,False,medium
+Q0029,Compare least common multiple and greatest common factor. How are they alike and how are they different?,Math,6,M6.NS.2,Analyze,2,3.503,M6.NS.2,False,medium
+Q0030,Assess the statement: 'the least common multiple of two numbers is always their product'. Support your evaluation with an example.,Math,6,M6.NS.2,Evaluate,3,4.391,Gr6 greatest,False,hard
+Q0031,"Critique this reasoning: ""the greatest common factor can be larger than one of the numbers."" Is it correct? Defend your decision with evidence about greatest common factor and least common multiple.",Math,6,M6.NS.2,Evaluate,3,4.751,m6.ns.2,False,hard
+Q0032,What is the unit rate? Choose the correct description.,Math,6,M6.RP.1,Remember,1,-0.147,M6.NS.1,False,easy
+Q0033,Which term describes the following: equivalent ratios describe the same relationship?,Math,6,M6.RP.1,Remember,1,0.732,,False,easy
+Q0034,Describe what tape diagram means when working with ratios and unit rates.,Math,6,M6.RP.1,Understand,1,1.58,,False,easy
+Q0035,Paraphrase the idea that equivalent ratios describe the same relationship.,Math,6,M6.RP.1,Understand,1,1.286,,False,easy
+Q0036,Why is it true that equivalent ratios describe the same relationship? Explain.,Math,6,M6.RP.1,Understand,1,2.05,S6.PS.1,False,easy
+Q0037,"Explain how you would solve this, then solve it: A pack of 9 notebooks costs $14. What is the unit rate in dollars per notebook?",Math,6,M6.RP.1,Apply,1,1.783,,False,easy
+Q0038,"Use what you know about ratios and unit rates to solve: The ratio of cats to dogs at a shelter is 3:7. If there are 21 dogs, how many cats are there?",Math,6,M6.RP.1,Apply,2,2.481,,False,medium
+Q0039,"Use what you know about ratios and unit rates to solve: The ratio of cats to dogs at a shelter is 4:5. If there are 21 dogs, how many cats are there?",Math,6,M6.RP.1,Apply,2,3.276,,False,medium
+Q0040,"For homework, explain how you would solve this, then solve it: The ratio of cats to dogs at a shelter is 5:5. If there are 21 dogs, how many cats are there?",Math,6,M6.RP.1,Apply,2,3.314,M6.RP.1,False,medium
+Q0041,"explain how you would solve this, then solve it: A pack of 11 notebooks costs $30. What is the unit rate in dollars per notebook?",Math,6,M6.RP.1,Apply,1,2.057,m6.rp.1,False,easy
+Q0042,"In the lab notebook, describe the steps and find the answer: The ratio of cats to dogs at a shelter is 3:3. If there are 21 dogs, how many cats are there?",Math,6,M6.RP.1,Apply,2,2.615,M6.RP.1,False,medium
+Q0043,"What pattern do you notice when you examine several examples of equivalent ratios? Break the problem into parts: The ratio of cats to dogs at a shelter is 4:5. If there are 21 dogs, how many cats are there?",Math,6,M6.RP.1,Analyze,4,5.175,RP.1,False,hard
+Q0044,"Which information in this problem is not needed? The ratio of cats to dogs at a shelter is 3:7. If there are 21 dogs, how many cats are there?",Math,6,M6.RP.1,Analyze,4,5.013,M6.RP.1,False,hard
+Q0045,"Two students solved ""The ratio of cats to dogs at a shelter is 4:5. If there are 35 dogs, how many cats are there?"" using different methods. Judge which method is more efficient and justify your choice.",Math,6,M6.RP.1,Evaluate,5,5.515,M6.RP.1,False,hard
+Q0046,Suppose you had to teach tape diagram with only everyday objects. Describe the activity you would make up.,Math,6,M6.RP.1,Create,4,5.819,Gr6 ratios,False,hard
+Q0047,"Compose a short explanation, with a diagram you invent, that connects unit rate to ratios and unit rates.",Math,6,M6.RP.1,Create,4,4.803,RP.1,False,hard
+Q0048,What is the base? Choose the correct description.,Math,6,M6.EE.1,Remember,1,1.433,,False,easy
+Q0049,State the rule that says an exponent tells how many times the base is used as a factor. Fill in the missing word: an ____ tells how many times the base is used as a factor.,Math,6,M6.EE.1,Remember,1,1.161,m6.ee.1,False,easy
+Q0050,Name the vocabulary word: base or power? Identify which one matches 'an exponent tells how many times the base is used as a factor'.,Math,6,M6.EE.1,Remember,1,0.477,m6.ee.1,False,easy
+Q0051,Define the term 'base'.,Math,6,M6.EE.1,Remember,1,0.318,,False,easy
+Q0052,List two key words used when studying evaluate expressions with exponents.,Math,6,M6.EE.1,Remember,1,0.49,S7.LS.2,False,easy
+Q0053,What is the power? Choose the correct description.,Math,6,M6.EE.1,Remember,1,-0.376,EE.1,False,easy
+Q0054,"What happens to base in this situation, and why? Evaluate the expression 2x^2 + 7 when x = 2.",Math,6,M6.EE.1,Understand,3,2.04,EE.1,False,easy
+Q0055,Interpret this statement for a younger student: 'an exponent tells how many times the base is used as a factor'.,Math,6,M6.EE.1,Understand,1,1.357,,False,easy
+Q0056,Describe what power means when working with evaluate expressions with exponents.,Math,6,M6.EE.1,Understand,1,1.02,,False,easy
+Q0057,"What happens to power in this situation, and why? Evaluate the expression 2x^2 + 8 when x = 6.",Math,6,M6.EE.1,Apply,3,2.871,,True,medium
+Q0058,"What happens to order of operations in this situation, and why? Evaluate 4^2 + 6 × (8 − 0).",Math,6,M6.EE.1,Understand,4,3.489,M6.EE.1,False,medium
+Q0059,Why is it true that operations inside parentheses are done before exponents? Explain.,Math,6,M6.EE.1,Understand,1,0.899,EE.1,False,easy
+Q0060,Differentiate between order of operations and exponent using an example of each.,Math,6,M6.EE.1,Analyze,2,3.168,Gr6 evaluate,False,medium
+Q0061,"A student answered this problem: ""Evaluate the expression 2x^2 + 7 when x = 2."" The student's work skipped a step. Examine the work and identify where the reasoning breaks down.",Math,6,M6.EE.1,Analyze,4,4.829,m6.ee.1,False,hard
+Q0062,Define the term 'inverse operation'.,Math,6,M6.EE.2,Remember,1,0.402,Gr6 solve,False,easy
+Q0063,Recall the definition of inverse operation and write it down.,Math,6,M6.EE.2,Remember,1,-0.01,S9.PS.3,False,easy
+Q0064,What is the inverse operation? Choose the correct description.,Math,6,M6.EE.2,Remember,1,0.784,EE.2,False,easy
+Q0065,Solve for x: x + 4 = 63. Show your work.,Math,6,M6.EE.2,Apply,1,2.158,Gr6 solve,False,easy
+Q0066,"explain how you would solve this, then solve it: Solve for x: x + 34 = 76.",Math,6,M6.EE.2,Apply,1,1.836,M9.F.1,False,easy
+Q0067,"Explain how you would solve this, then solve it: Solve for x: x + 10 = 65.",Math,6,M6.EE.2,Apply,1,1.44,Gr6 solve,False,easy
+Q0068,"Explain how you would solve this, then solve it: Solve 4x = 108 and check your solution.",Math,6,M6.EE.2,Apply,1,2.645,M6.EE.2,False,medium
+Q0069,Solve 6x = 20 and check your solution.,Math,6,M6.EE.2,Apply,1,2.801,EE.2,False,medium
+Q0070,Describe the steps and find the answer: Solve for x: x + 23 = 69.,Math,6,M6.EE.2,Apply,1,2.463,EE.2,False,medium
+Q0071,Solve 7x = 16 and check your solution. Show your work.,Math,6,M6.EE.2,Understand,1,1.78,m6.ee.2,True,easy
+Q0072,What pattern do you notice when you examine several examples of inverse operation? Break the problem into parts: Solve for x: x + 24 = 82.,Math,6,M6.EE.2,Analyze,3,3.774,,False,hard
+Q0073,"Organize the following ideas into a diagram that shows how they connect: one-step equation, solution of an equation, solve one-step equations.",Math,6,M6.EE.2,Analyze,2,3.191,,False,medium
+Q0074,"Explain why the answer to ""Solve for x: x + 22 = 88."" would change if one of the numbers were doubled.",Math,6,M6.EE.2,Evaluate,3,3.054,Gr6 solve,True,medium
+Q0075,"Explain why the answer to ""Solve 8x = 15 and check your solution."" would change if one of the numbers were doubled.",Math,6,M6.EE.2,Analyze,3,3.323,M6.EE.2,False,medium
+Q0076,Analyze the relationship between one-step equation and inverse operation in solve one-step equations.,Math,6,M6.EE.2,Analyze,2,3.38,EE.2,False,medium
+Q0077,Differentiate between one-step equation and solution of an equation using an example of each.,Math,6,M6.EE.2,Analyze,2,3.466,EE.2,False,medium
+Q0078,Decide whether this conclusion is valid and argue your position: an equation can only have a whole number as its solution.,Math,6,M6.EE.2,Evaluate,3,4.149,EE.2,False,hard
+Q0079,Is it reasonable to say that an equation can only have a whole number as its solution? Explain your thinking.,Math,6,M6.EE.2,Evaluate,3,3.98,,False,hard
+Q0080,Suppose you had to teach inverse operation with only everyday objects. Describe the activity you would make up.,Math,6,M6.EE.2,Create,4,5.696,EE.2,False,hard
+Q0081,Name the vocabulary word: area or base and height? Identify which one matches 'the area of a triangle is half of base times height'.,Math,6,M6.G.1,Remember,1,-0.488,Gr6 area,False,easy
+Q0082,Recall the definition of composite figure and write it down.,Math,6,M6.G.1,Remember,1,0.84,G.1,False,easy
+Q0083,Recall the definition of base and height and write it down.,Math,6,M6.G.1,Remember,1,0.47,G.1,False,easy
+Q0084,Which statement best describes base and height? Explain your choice.,Math,6,M6.G.1,Understand,1,1.806,M6.G.1,False,easy
+Q0085,Describe the steps and find the answer: A garden is shaped like a trapezoid with parallel sides 8 m and 13 m and height 7 m. Find its area in square units.,Math,6,M6.G.1,Apply,2,3.276,G.1,False,medium
+Q0086,Use what you know about area of triangles and polygons to solve: A garden is shaped like a trapezoid with parallel sides 4 m and 16 m and height 5 m. Find its area in square units.,Math,6,M6.G.1,Apply,2,3.036,G.1,False,medium
+Q0087,Use what you know about area of triangles and polygons to solve: Find the area of a triangle with base 7 cm and height 15 cm.,Math,6,M6.G.1,Apply,1,2.734,,False,medium
+Q0088,Describe the steps and find the answer: Find the area of a triangle with base 6 cm and height 6 cm.,Math,6,M6.G.1,Apply,1,2.664,,False,medium
+Q0089,"Explain how you would solve this, then solve it: A garden is shaped like a trapezoid with parallel sides 5 m and 10 m and height 8 m. Find its area in square units.",Math,6,M6.G.1,Apply,2,2.844,m6.g.1,False,medium
+Q0090,Differentiate between square units and composite figure using an example of each.,Math,6,M6.G.1,Analyze,2,2.7,G.1,False,medium
+Q0091,Is it reasonable to say that the area of a triangle is base times height? Explain your thinking.,Math,6,M6.G.1,Evaluate,3,4.164,G.1,False,hard
+Q0092,"Two students solved ""A garden is shaped like a trapezoid with parallel sides 5 m and 16 m and height 8 m. Find its area in square units."" using different methods. Judge which method is more efficient and justify your choice.",Math,6,M6.G.1,Evaluate,5,6.243,G.1,False,hard
+Q0093,"Two students solved ""Find the area of a triangle with base 12 cm and height 11 cm."" using different methods. Judge which method is more efficient and justify your choice.",Math,6,M6.G.1,Evaluate,4,5.007,,False,hard
+Q0094,"Identify the range in this problem: Find the mean and median of the data set: 19, 10, 23, 5, 14.",Math,6,M6.SP.1,Remember,4,2.542,,False,medium
+Q0095,State the rule that says the median is the middle value of ordered data. Fill in the missing word: the median is the middle value of ____ data.,Math,6,M6.SP.1,Remember,1,0.819,M6.SP.1,False,easy
+Q0096,State the rule that says an outlier can pull the mean away from the center. Fill in the missing word: an ____ can pull the mean away from the center.,Math,6,M6.SP.1,Remember,1,0.835,,False,easy
+Q0097,Define the term 'mean'.,Math,6,M6.SP.1,Remember,1,0.729,,False,easy
+Q0098,"What happens to outlier in this situation, and why? Find the mean and median of the data set: 13, 28, 23, 20, 24.",Math,6,M6.SP.1,Understand,4,3.129,S7.LS.1,False,medium
+Q0099,Explain in your own words why the median is the middle value of ordered data.,Math,6,M6.SP.1,Understand,1,1.183,,False,easy
+Q0100,Summarize how measures of center and spread works in two or three sentences.,Math,6,M6.SP.1,Understand,1,0.822,,False,easy
+Q0101,"Which information in this problem is not needed? Find the mean and median of the data set: 24, 21, 11, 7, 11.",Math,6,M6.SP.1,Analyze,5,4.902,Gr6 measures,False,hard
+Q0102,Analyze the relationship between mean and median in measures of center and spread.,Math,6,M6.SP.1,Analyze,2,3.923,m6.sp.1,False,hard
+Q0103,"What pattern do you notice when you examine several examples of median? Break the problem into parts: Find the mean and median of the data set: 25, 10, 7, 4, 16.",Math,6,M6.SP.1,Analyze,5,5.213,,False,hard
+Q0104,"Explain why the answer to ""The quiz scores are 65, 100, 62, 77, 89, 81. What is the range of the scores?"" would change if one of the numbers were doubled.",Math,6,M6.SP.1,Analyze,3,3.753,,False,hard
+Q0105,"Explain why the answer to ""Find the mean and median of the data set: 5, 24, 23, 10, 5."" would change if one of the numbers were doubled.",Math,6,M6.SP.1,Analyze,5,4.975,M6.SP.1,False,hard
+Q0106,"Critique this reasoning: ""the mean is always the best measure of center."" Is it correct? Defend your decision with evidence about measures of center and spread.",Math,6,M6.SP.1,Evaluate,3,4.526,,False,hard
+Q0107,Decide whether this conclusion is valid and argue your position: the median and the mean are always equal.,Math,6,M6.SP.1,Evaluate,3,2.905,Gr6 measures,False,medium
+Q0108,Define the term 'y = kx'.,Math,7,M7.RP.1,Remember,1,2.043,RP.1,False,easy
+Q0109,Define the term 'proportional relationship'.,Math,7,M7.RP.1,Understand,1,1.07,,True,easy
+Q0110,Name the vocabulary word: constant of proportionality or origin? Identify which one matches 'the ratio y/x is the same for every pair in a proportional table'.,Math,7,M7.RP.1,Remember,1,1.478,Gr7 proportional,False,easy
+Q0111,Explain in your own words why the graph of a proportional relationship is a straight line through the origin.,Math,7,M7.RP.1,Understand,1,1.94,,False,easy
+Q0112,Why is it true that the ratio y/x is the same for every pair in a proportional table? Explain.,Math,7,M7.RP.1,Understand,1,2.24,,False,medium
+Q0113,Summarize how proportional relationships works in two or three sentences.,Math,7,M7.RP.1,Understand,1,2.125,Gr7 proportional,False,easy
+Q0114,"What happens to constant of proportionality in this situation, and why? A printer prints 39 pages in 2 minutes at a constant rate. Write an equation y = kx for pages y after x minutes.",Math,7,M7.RP.1,Apply,3,2.708,RP.1,True,medium
+Q0115,"In a table, x = 2, 4, 6 and y = 16, 32, 48. Find the constant of proportionality k in y = kx.",Math,7,M7.RP.1,Apply,2,3.324,Gr7 proportional,False,medium
+Q0116,"In a table, x = 2, 4, 6 and y = 12, 24, 36. Find the constant of proportionality k in y = kx. Show your work.",Math,7,M7.RP.1,Apply,2,3.793,RP.1,False,hard
+Q0117,"In a table, x = 2, 4, 6 and y = 8, 16, 24. Find the constant of proportionality k in y = kx.",Math,7,M7.RP.1,Apply,2,2.987,,False,medium
+Q0118,Describe the steps and find the answer: A printer prints 14 pages in 2 minutes at a constant rate. Write an equation y = kx for pages y after x minutes.,Math,7,M7.RP.1,Apply,2,3.82,,False,hard
+Q0119,"For homework, describe the steps and find the answer: In a table, x = 2, 4, 6 and y = 18, 36, 54. Find the constant of proportionality k in y = kx.",Math,7,M7.RP.1,Apply,2,2.975,Gr7 proportional,False,medium
+Q0120,Differentiate between y = kx and constant of proportionality using an example of each.,Math,7,M7.RP.1,Analyze,2,3.084,M7.RP.1,False,medium
+Q0121,Differentiate between origin and proportional relationship using an example of each.,Math,7,M7.RP.1,Analyze,2,3.453,M7.RP.1,False,medium
+Q0122,"Which information in this problem is not needed? In a table, x = 2, 4, 6 and y = 16, 32, 48. Find the constant of proportionality k in y = kx.",Math,7,M7.RP.1,Analyze,4,5.2,S6.ES.2,False,hard
+Q0123,"Critique this reasoning: ""if both quantities increase the relationship must be proportional."" Is it correct? Defend your decision with evidence about proportional relationships.",Math,7,M7.RP.1,Evaluate,3,4.468,M7.RP.1,False,hard
+Q0124,"Design your own word problem that requires proportional relationships, then write a complete solution.",Math,7,M7.RP.1,Create,4,6.176,,False,hard
+Q0125,Suppose you had to teach y = kx with only everyday objects. Describe the activity you would make up.,Math,7,M7.RP.1,Create,4,5.374,Gr7 proportional,False,hard
+Q0126,What is the percent change? Choose the correct description.,Math,7,M7.RP.2,Remember,1,1.287,,False,easy
+Q0127,Which term describes the following: percent change compares the change to the original amount?,Math,7,M7.RP.2,Remember,1,1.46,,False,easy
+Q0128,What is meant by discount?,Math,7,M7.RP.2,Remember,1,1.246,M7.RP.2,False,easy
+Q0129,State the rule that says a percent is a rate per hundred. Fill in the missing word: a ____ is a rate per hundred.,Math,7,M7.RP.2,Remember,1,1.46,,False,easy
+Q0130,Interpret this statement for a younger student: 'percent change compares the change to the original amount'.,Math,7,M7.RP.2,Understand,1,1.306,m7.rp.2,False,easy
+Q0131,Summarize how percent problems works in two or three sentences.,Math,7,M7.RP.2,Understand,1,2.347,,False,medium
+Q0132,Give an example that illustrates markup.,Math,7,M7.RP.2,Understand,1,1.5,RP.2,False,easy
+Q0133,"A jacket costs $79. It is on sale for 30% off, then 6% sales tax is added. What is the final price? Show your work.",Math,7,M7.RP.2,Analyze,3,3.819,,True,hard
+Q0134,Compare discount and markup. How are they alike and how are they different?,Math,7,M7.RP.2,Analyze,2,4.183,m7.rp.2,False,hard
+Q0135,"Explain why the answer to ""A town's population grew from 4400 to 5400. Find the percent change."" would change if one of the numbers were doubled.",Math,7,M7.RP.2,Analyze,4,4.685,M7.RP.2,False,hard
+Q0136,Decide whether this conclusion is valid and argue your position: a 20% discount on $40 saves $20.,Math,7,M7.RP.2,Evaluate,3,4.938,,False,hard
+Q0137,Is it reasonable to say that a 50% increase followed by a 50% decrease returns to the original price? Explain your thinking.,Math,7,M7.RP.2,Evaluate,3,4.386,RP.2,False,hard
+Q0138,Create a poster or model that teaches a younger student about discount and percent change.,Math,7,M7.RP.2,Create,4,5.739,Gr7 percent,False,hard
+Q0139,"Write an original problem similar to ""A jacket costs $119. It is on sale for 25% off, then 8% sales tax is added. What is the final price?"" but with a new context, and construct an answer key.",Math,7,M7.RP.2,Create,7,8.465,,False,hard
+Q0140,Identify the additive inverse in this problem: Compute (−4) + 7 − (−2).,Math,7,M7.NS.1,Remember,3,1.832,Gr7 operations,False,easy
+Q0141,What is meant by additive inverse?,Math,7,M7.NS.1,Remember,1,1.047,Gr7 operations,False,easy
+Q0142,Name the vocabulary word: number line or integer? Identify which one matches 'the product of two negative numbers is positive'.,Math,7,M7.NS.1,Remember,1,1.287,M7.NS.1,False,easy
+Q0143,What is the number line? Choose the correct description.,Math,7,M7.NS.1,Remember,1,1.201,m7.ns.1,False,easy
+Q0144,Recall the definition of number line and write it down.,Math,7,M7.NS.1,Remember,1,1.27,,False,easy
+Q0145,Paraphrase the idea that a number and its opposite add to zero.,Math,7,M7.NS.1,Understand,1,2.162,,False,easy
+Q0146,Why is it true that a number and its opposite add to zero? Explain.,Math,7,M7.NS.1,Understand,1,2.403,,False,medium
+Q0147,Explain in your own words why the product of two negative numbers is positive.,Math,7,M7.NS.1,Understand,1,1.459,,False,easy
+Q0148,Describe what integer means when working with operations with integers.,Math,7,M7.NS.1,Remember,1,1.57,Gr7 operations,True,easy
+Q0149,Give an example that illustrates number line.,Math,7,M7.NS.1,Understand,1,2.071,M7.NS.1,False,easy
+Q0150,The temperature was −3°C at dawn and rose 8 degrees by noon. What was the noon temperature? Show your work.,Math,7,M7.NS.1,Apply,1,2.047,M6.EE.2,False,easy
+Q0151,Compute (−12) + 3 − (−9).,Math,7,M7.NS.1,Apply,2,2.124,m7.ns.1,False,easy
+Q0152,"Explain how you would solve this, then solve it: Compute (−5) + 16 − (−11).",Math,7,M7.NS.1,Apply,2,2.877,m7.ns.1,False,medium
+Q0153,"Explain how you would solve this, then solve it: The temperature was −6°C at dawn and rose 7 degrees by noon. What was the noon temperature?",Math,7,M7.NS.1,Apply,1,1.889,,False,easy
+Q0154,The temperature was −10°C at dawn and rose 8 degrees by noon. What was the noon temperature? Show your work.,Math,7,M7.NS.1,Apply,1,2.462,,False,medium
+Q0155,Compute (−6) + 1 − (−11). Show your work.,Math,7,M7.NS.1,Apply,2,1.983,NS.1,False,easy
+Q0156,The temperature was −12°C at dawn and rose 9 degrees by noon. What was the noon temperature? Show your work.,Math,7,M7.NS.1,Apply,1,2.63,,False,medium
+Q0157,compute (−13) + 1 − (−8).,Math,7,M7.NS.1,Apply,2,2.935,M7.NS.1,False,medium
+Q0158,Is it reasonable to say that subtracting a negative number makes the result smaller? Explain your thinking.,Math,7,M7.NS.1,Evaluate,3,4.897,,False,hard
+Q0159,Which term describes the following: a two-step equation needs two inverse operations?,Math,7,M7.EE.1,Remember,1,1.309,,False,easy
+Q0160,Identify the inequality in this problem: Solve the inequality 4x − 2 > 15 and graph the solution on a number line.,Math,7,M7.EE.1,Remember,4,4.048,,False,hard
+Q0161,What is the solution set? Choose the correct description.,Math,7,M7.EE.1,Remember,1,0.991,EE.1,False,easy
+Q0162,Identify the inverse operations in this problem: Solve the inequality 6x − 9 > 25 and graph the solution on a number line.,Math,7,M7.EE.1,Remember,4,2.571,EE.1,False,medium
+Q0163,Which statement best describes inverse operations? Explain your choice.,Math,7,M7.EE.1,Apply,1,1.096,M7.SP.1,True,easy
+Q0164,Why is it true that a two-step equation needs two inverse operations? Explain.,Math,7,M7.EE.1,Understand,1,2.249,M7.EE.1,False,medium
+Q0165,Which statement best describes two-step equation? Explain your choice.,Math,7,M7.EE.1,Understand,1,1.691,,False,easy
+Q0166,Solve the inequality 2x − 6 > 26 and graph the solution on a number line.,Math,7,M7.EE.1,Apply,3,4.267,S6.PS.1,False,hard
+Q0167,use what you know about two-step equations and inequalities to solve: Solve 5x + 17 = 42.,Math,7,M7.EE.1,Apply,2,2.772,,False,medium
+Q0168,Solve 7x + 19 = 43.,Math,7,M7.EE.1,Apply,2,2.841,M7.EE.1,False,medium
+Q0169,Solve 4x + 8 = 35. Show your work.,Math,7,M7.EE.1,Apply,2,3.155,M7.EE.1,False,medium
+Q0170,"Explain how you would solve this, then solve it: Solve 9x + 9 = 46.",Math,7,M7.EE.1,Apply,2,2.612,Gr7 two-step,False,medium
+Q0171,"For homework, use what you know about two-step equations and inequalities to solve: Solve 3x + 10 = 83.",Math,7,M7.EE.1,Apply,2,3.735,Gr7 two-step,False,medium
+Q0172,Solve the inequality 4x − 5 > 12 and graph the solution on a number line.,Math,7,M7.EE.1,Apply,3,3.031,M7.EE.1,False,medium
+Q0173,What pattern do you notice when you examine several examples of inequality? Break the problem into parts: Solve the inequality 4x − 2 > 12 and graph the solution on a number line.,Math,7,M7.EE.1,Analyze,5,5.168,EE.1,False,hard
+Q0174,"Explain why the answer to ""Solve 4x + 16 = 81."" would change if one of the numbers were doubled.",Math,7,M7.EE.1,Analyze,4,3.85,M7.EE.1,False,hard
+Q0175,Plan an investigation to test the idea that a two-step equation needs two inverse operations. Describe the steps and materials you would use.,Math,7,M7.EE.1,Create,4,5.488,EE.1,False,hard
+Q0176,Which term describes the following: the circumference of a circle is pi times its diameter?,Math,7,M7.G.1,Remember,1,1.28,m7.g.1,False,easy
+Q0177,What is the diameter? Choose the correct description.,Math,7,M7.G.1,Remember,1,0.955,m7.g.1,False,easy
+Q0178,Identify the diameter in this problem: A circular pond has a diameter of 11 m. Find its area using π ≈ 3.14.,Math,7,M7.G.1,Remember,3,2.416,M6.G.1,False,medium
+Q0179,Paraphrase the idea that the circumference of a circle is pi times its diameter.,Math,7,M7.G.1,Remember,1,1.633,,True,easy
+Q0180,"What happens to pi in this situation, and why? A circular pond has a diameter of 15 m. Find its area using π ≈ 3.14.",Math,7,M7.G.1,Understand,3,2.909,M7.G.1,False,medium
+Q0181,Paraphrase the idea that the area of a circle is pi times the radius squared.,Math,7,M7.G.1,Understand,1,1.892,M7.G.1,False,easy
+Q0182,Which statement best describes pi? Explain your choice.,Math,7,M7.G.1,Understand,1,1.021,M7.G.1,False,easy
+Q0183,Which statement best describes radius? Explain your choice.,Math,7,M7.G.1,Understand,1,1.63,M7.G.1,False,easy
+Q0184,Find the circumference of a circle with radius 3 cm. Use π ≈ 3.14.,Math,7,M7.G.1,Apply,2,2.938,M7.RP.2,False,medium
+Q0185,Find the circumference of a circle with radius 8 cm. Use π ≈ 3.14.,Math,7,M7.G.1,Apply,2,2.992,G.1,False,medium
+Q0186,Describe the steps and find the answer: Find the circumference of a circle with radius 7 cm. Use π ≈ 3.14.,Math,7,M7.G.1,Apply,2,3.866,M7.G.1,False,hard
+Q0187,"Explain how you would solve this, then solve it: Find the circumference of a circle with radius 9 cm. Use π ≈ 3.14.",Math,7,M7.G.1,Apply,2,3.562,,False,medium
+Q0188,A circular pond has a diameter of 5 m. Find its area using π ≈ 3.14.,Math,7,M7.G.1,Apply,2,3.247,,False,medium
+Q0189,Use what you know about circumference and area of circles to solve: A circular pond has a diameter of 20 m. Find its area using π ≈ 3.14.,Math,7,M7.G.1,Apply,2,3.04,,False,medium
+Q0190,Describe the steps and find the answer: Find the circumference of a circle with radius 6 cm. Use π ≈ 3.14.,Math,7,M7.G.1,Apply,2,2.695,G.1,False,medium
+Q0191,Describe the steps and find the answer: Find the circumference of a circle with radius 9 cm. Use π ≈ 3.14.,Math,7,M7.G.1,Apply,2,3.618,,False,medium
+Q0192,Analyze the relationship between radius and diameter in circumference and area of circles.,Math,7,M7.G.1,Analyze,2,3.682,M7.SP.1,False,medium
+Q0193,Compare diameter and radius. How are they alike and how are they different?,Math,7,M7.G.1,Analyze,2,3.498,,False,medium
+Q0194,A classmate claims that the diameter is half the radius. Do you agree or disagree? Justify your answer.,Math,7,M7.G.1,Evaluate,3,5.142,G.1,False,hard
+Q0195,Develop a method to check answers for problems about circumference and area of circles and produce one worked example.,Math,7,M7.G.1,Create,4,5.586,,False,hard
+Q0196,Suppose you had to teach pi with only everyday objects. Describe the activity you would make up.,Math,7,M7.G.1,Create,4,5.764,M9.A.2,False,hard
+Q0197,Name the vocabulary word: theoretical probability or sample space? Identify which one matches 'probability is a number from 0 to 1'.,Math,7,M7.SP.1,Remember,1,1.52,M7.SP.1,False,easy
+Q0198,Identify the experimental probability in this problem: A fair number cube is rolled 120 times. How many times would you expect to roll a 5?,Math,7,M7.SP.1,Remember,3,3.122,SP.1,False,medium
+Q0199,List two key words used when studying probability of simple events.,Math,7,M7.SP.1,Remember,1,0.876,,False,easy
+Q0200,"Identify the sample space in this problem: A bag holds 4 red, 4 blue and 6 green marbles. What is the probability of picking a blue marble at random?",Math,7,M7.SP.1,Remember,3,2.973,,False,medium
+Q0201,Interpret this statement for a younger student: 'probability is a number from 0 to 1'.,Math,7,M7.SP.1,Understand,1,0.927,M7.SP.1,False,easy
+Q0202,Interpret this statement for a younger student: 'experimental probability gets closer to theoretical probability over many trials'.,Math,7,M7.SP.1,Understand,1,1.197,M7.SP.1,False,easy
+Q0203,Why is it true that experimental probability gets closer to theoretical probability over many trials? Explain.,Math,7,M7.SP.1,Understand,1,2.667,M7.SP.1,False,medium
+Q0204,Which statement best describes outcome? Explain your choice.,Math,7,M7.SP.1,Understand,1,0.798,SP.1,False,easy
+Q0205,Describe the steps and find the answer: A fair number cube is rolled 300 times. How many times would you expect to roll a 3?,Math,7,M7.SP.1,Apply,2,3.577,Gr7 probability,False,medium
+Q0206,"Organize the following ideas into a diagram that shows how they connect: outcome, theoretical probability, probability of simple events.",Math,7,M7.SP.1,Analyze,2,2.667,,False,medium
+Q0207,"What pattern do you notice when you examine several examples of theoretical probability? Break the problem into parts: A bag holds 4 red, 3 blue and 3 green marbles. What is the probability of picking a blue marble at random?",Math,7,M7.SP.1,Analyze,4,5.513,M7.SP.1,False,hard
+Q0208,Decide whether this conclusion is valid and argue your position: a probability of 0.5 means the event happens every other time.,Math,7,M7.SP.1,Evaluate,3,5.609,m7.sp.1,False,hard
+Q0209,"Decide whether this conclusion is valid and argue your position: if a coin landed heads five times, tails is more likely next.",Math,7,M7.SP.1,Evaluate,3,5.035,Gr7 probability,False,hard
+Q0210,"Write an original problem similar to ""A bag holds 7 red, 2 blue and 1 green marbles. What is the probability of picking a blue marble at random?"" but with a new context, and construct an answer key.",Math,7,M7.SP.1,Create,6,6.227,,False,hard
+Q0211,Create a poster or model that teaches a younger student about experimental probability and theoretical probability.,Math,7,M7.SP.1,Create,4,4.731,,False,hard
+Q0212,Create a poster or model that teaches a younger student about sample space and experimental probability.,Math,7,M7.SP.1,Create,4,5.724,m7.sp.1,False,hard
+Q0213,What is meant by power of ten?,Math,8,M8.EE.1,Remember,1,1.039,m8.ee.1,False,easy
+Q0214,Define the term 'product of powers'.,Math,8,M8.EE.1,Remember,1,1.772,M8.EE.1,False,easy
+Q0215,What is the negative exponent? Choose the correct description.,Math,8,M8.EE.1,Remember,1,0.962,EE.1,False,easy
+Q0216,What is meant by negative exponent?,Math,8,M8.EE.1,Remember,1,1.1,,False,easy
+Q0217,Why is it true that a negative exponent means the reciprocal of the positive power? Explain.,Math,8,M8.EE.1,Understand,1,1.539,M8.EE.1,False,easy
+Q0218,Give an example that illustrates negative exponent.,Math,8,M8.EE.1,Understand,1,1.858,m8.ee.1,False,easy
+Q0219,Interpret this statement for a younger student: 'a negative exponent means the reciprocal of the positive power'.,Math,8,M8.EE.1,Understand,1,1.489,,False,easy
+Q0220,"Explain how you would solve this, then solve it: Simplify (3 × 10^2) × (2 × 10^1) and write the answer in scientific notation.",Math,8,M8.EE.1,Apply,2,3.42,M6.G.1,False,medium
+Q0221,simplify (3 × 10^4) × (2 × 10^-4) and write the answer in scientific notation.,Math,8,M8.EE.1,Apply,2,3.277,,False,medium
+Q0222,use what you know about integer exponents and scientific notation to solve: Write 61000000 in scientific notation.,Math,8,M8.EE.1,Apply,1,2.169,Gr8 integer,False,easy
+Q0223,Write 92000000 in scientific notation.,Math,8,M8.EE.1,Apply,1,1.934,M6.SP.1,False,easy
+Q0224,"Explain how you would solve this, then solve it: Simplify (3 × 10^5) × (2 × 10^0) and write the answer in scientific notation.",Math,8,M8.EE.1,Apply,2,4.034,,False,hard
+Q0225,Simplify (3 × 10^3) × (2 × 10^1) and write the answer in scientific notation.,Math,8,M8.EE.1,Understand,2,3.878,M8.EE.1,True,hard
+Q0226,"Organize the following ideas into a diagram that shows how they connect: product of powers, power of ten, integer exponents and scientific notation.",Math,8,M8.EE.1,Evaluate,2,3.954,EE.1,True,hard
+Q0227,"A student answered this problem: ""Simplify (3 × 10^2) × (2 × 10^1) and write the answer in scientific notation."" The student's work skipped a step. Examine the work and identify where the reasoning breaks down.",Math,8,M8.EE.1,Analyze,4,4.944,M8.EE.1,False,hard
+Q0228,"Write an original problem similar to ""Write 930000 in scientific notation."" but with a new context, and construct an answer key.",Math,8,M8.EE.1,Create,5,6.667,,False,hard
+Q0229,Which statement best describes variables on both sides? Explain your choice.,Math,8,M8.EE.2,Understand,1,1.977,EE.2,False,easy
+Q0230,Solve 5x − 3 = 4x + 18.,Math,8,M8.EE.2,Understand,3,2.955,S6.ES.2,True,medium
+Q0231,Solve 7x − 7 = 3x + 38.,Math,8,M8.EE.2,Apply,3,3.474,S8.PS.2,False,medium
+Q0232,"explain how you would solve this, then solve it: Solve 3(x + 3) = 1x + 14 using the distributive property.",Math,8,M8.EE.2,Apply,3,4.409,M8.EE.2,False,hard
+Q0233,"In the lab notebook, solve 5x − 4 = 3x + 21. Show your work.",Math,8,M8.EE.2,Apply,3,4.314,M8.EE.2,False,hard
+Q0234,"For homework, solve 3(x + 1) = 2x + 13 using the distributive property.",Math,8,M8.EE.2,Apply,3,2.781,m8.ee.2,False,medium
+Q0235,Compare distributive property and infinitely many solutions. How are they alike and how are they different?,Math,8,M8.EE.2,Analyze,2,3.237,,False,medium
+Q0236,"Explain why the answer to ""Solve 2(x + 6) = 2x + 26 using the distributive property."" would change if one of the numbers were doubled.",Math,8,M8.EE.2,Analyze,5,5.216,,False,hard
+Q0237,Which information in this problem is not needed? Solve 2(x + 4) = 3x + 13 using the distributive property.,Math,8,M8.EE.2,Analyze,5,5.254,,False,hard
+Q0238,Differentiate between distributive property and infinitely many solutions using an example of each.,Math,8,M8.EE.2,Analyze,2,3.893,S6.PS.1,False,hard
+Q0239,"Critique this reasoning: ""every linear equation has exactly one solution."" Is it correct? Defend your decision with evidence about linear equations in one variable.",Math,8,M8.EE.2,Evaluate,3,5.404,m8.ee.2,False,hard
+Q0240,"Two students solved ""Solve 8x − 3 = 4x + 37."" using different methods. Judge which method is more efficient and justify your choice.",Math,8,M8.EE.2,Evaluate,6,6.827,,False,hard
+Q0241,"Design your own word problem that requires linear equations in one variable, then write a complete solution.",Math,8,M8.EE.2,Create,4,6.35,M8.EE.2,False,hard
+Q0242,Suppose you had to teach no solution with only everyday objects. Describe the activity you would make up.,Math,8,M8.EE.2,Create,4,4.999,,False,hard
+Q0243,Define the term 'y-intercept'.,Math,8,M8.F.1,Remember,1,0.765,,False,easy
+Q0244,Name the vocabulary word: slope or linear function? Identify which one matches 'the y-intercept is the value of y when x is zero'.,Math,8,M8.F.1,Remember,1,1.623,m8.f.1,False,easy
+Q0245,Interpret this statement for a younger student: 'the y-intercept is the value of y when x is zero'.,Math,8,M8.F.1,Understand,1,1.309,,False,easy
+Q0246,Why is it true that the y-intercept is the value of y when x is zero? Explain.,Math,8,M8.F.1,Understand,1,2.42,M8.F.1,False,medium
+Q0247,"Find the slope of the line through (1, -1) and (6, 13).",Math,8,M8.F.1,Apply,2,2.604,,False,medium
+Q0248,"For homework, find the slope of the line through (-5, 1) and (11, 10). Show your work.",Math,8,M8.F.1,Analyze,2,2.794,,True,medium
+Q0249,A taxi charges $3 plus $3 per km. Write the linear function y = mx + b and state the slope.,Math,8,M8.F.1,Apply,2,2.313,,False,medium
+Q0250,A taxi charges $4 plus $2 per km. Write the linear function y = mx + b and state the slope.,Math,8,M8.F.1,Apply,2,4.296,,False,hard
+Q0251,"Explain how you would solve this, then solve it: Find the slope of the line through (-4, 3) and (8, 11).",Math,8,M8.F.1,Apply,2,3.352,,False,medium
+Q0252,A taxi charges $2 plus $3 per km. Write the linear function y = mx + b and state the slope.,Math,8,M8.F.1,Apply,2,3.222,,False,medium
+Q0253,Differentiate between slope and y-intercept using an example of each.,Math,8,M8.F.1,Analyze,2,3.486,m8.f.1,False,medium
+Q0254,"A student answered this problem: ""A taxi charges $4 plus $1 per km. Write the linear function y = mx + b and state the slope."" The student's work skipped a step. Examine the work and identify where the reasoning breaks down.",Math,8,M8.F.1,Analyze,4,5.347,F.1,False,hard
+Q0255,Decide whether this conclusion is valid and argue your position: the slope of a horizontal line is undefined.,Math,8,M8.F.1,Create,3,5.347,,True,hard
+Q0256,"Two students solved ""A taxi charges $5 plus $1 per km. Write the linear function y = mx + b and state the slope."" using different methods. Judge which method is more efficient and justify your choice.",Math,8,M8.F.1,Evaluate,5,5.636,Gr8 slope,False,hard
+Q0257,"Critique this reasoning: ""a line that goes down from left to right has positive slope."" Is it correct? Defend your decision with evidence about slope and linear functions.",Math,8,M8.F.1,Evaluate,3,5.061,F.1,False,hard
+Q0258,Develop a method to check answers for problems about slope and linear functions and produce one worked example.,Math,8,M8.F.1,Create,4,5.701,M8.F.1,False,hard
+Q0259,Identify the hypotenuse in this problem: A right triangle has legs 9 cm and 10 cm. Find the hypotenuse.,Math,8,M8.G.1,Remember,4,2.697,m8.g.1,False,medium
+Q0260,What is meant by leg of a right triangle?,Math,8,M8.G.1,Remember,1,0.926,G.1,False,easy
+Q0261,List two key words used when studying pythagorean theorem.,Math,8,M8.G.1,Remember,1,0.855,,False,easy
+Q0262,Paraphrase the idea that in a right triangle a^2 + b^2 = c^2 where c is the hypotenuse.,Math,8,M8.G.1,Understand,1,2.034,M8.G.1,False,easy
+Q0263,Explain in your own words why the hypotenuse is the longest side of a right triangle.,Math,8,M8.G.1,Understand,1,1.379,Gr8 pythagorean,False,easy
+Q0264,Describe what Pythagorean theorem means when working with pythagorean theorem.,Math,8,M8.G.1,Understand,1,1.547,,False,easy
+Q0265,Explain in your own words why in a right triangle a^2 + b^2 = c^2 where c is the hypotenuse.,Math,8,M8.G.1,Understand,1,1.959,,False,easy
+Q0266,"Explain why the answer to ""A right triangle has legs 8 cm and 16 cm. Find the hypotenuse."" would change if one of the numbers were doubled.",Math,8,M8.G.1,Analyze,5,5.924,M8.G.1,False,hard
+Q0267,"Write an original problem similar to ""A 11 m ladder leans against a wall with its foot 6 m from the wall. How high up the wall does it reach?"" but with a new context, and construct an answer key.",Math,8,M8.G.1,Create,7,7.389,M8.G.1,False,hard
+Q0268,"Write an original problem similar to ""A right triangle has legs 5 cm and 8 cm. Find the hypotenuse."" but with a new context, and construct an answer key.",Math,8,M8.G.1,Create,7,8.027,M8.G.1,False,hard
+Q0269,Create a poster or model that teaches a younger student about leg of a right triangle and Pythagorean theorem.,Math,8,M8.G.1,Create,4,6.095,,False,hard
+Q0270,State the rule that says volume is measured in cubic units. Fill in the missing word: volume is ____ in cubic units.,Math,8,M8.G.2,Remember,1,1.856,,False,easy
+Q0271,Name the vocabulary word: cone or volume? Identify which one matches 'a cone has one third of the volume of a cylinder with the same base and height'.,Math,8,M8.G.2,Remember,1,1.866,,False,easy
+Q0272,What is the cone? Choose the correct description.,Math,8,M8.G.2,Remember,1,0.662,,False,easy
+Q0273,"List two key words used when studying volume of cylinders, cones and spheres.",Math,8,M8.G.2,Remember,1,1.34,,False,easy
+Q0274,Interpret this statement for a younger student: 'a cone has one third of the volume of a cylinder with the same base and height'.,Math,8,M8.G.2,Understand,1,2.175,Gr8 volume,False,easy
+Q0275,Give an example that illustrates volume.,Math,8,M8.G.2,Understand,1,2.151,M8.G.2,False,easy
+Q0276,Explain in your own words why volume is measured in cubic units.,Math,8,M8.G.2,Understand,1,1.819,,False,easy
+Q0277,"What happens to sphere in this situation, and why? Find the volume of a cylinder with radius 6 cm and height 7 cm. Use π ≈ 3.14.",Math,8,M8.G.2,Understand,3,3.359,G.2,False,medium
+Q0278,"Describe what sphere means when working with volume of cylinders, cones and spheres.",Math,8,M8.G.2,Understand,1,2.054,m8.g.2,False,easy
+Q0279,What pattern do you notice when you examine several examples of cone? Break the problem into parts: Find the volume of a sphere with radius 3 m. Leave your answer in terms of π.,Math,8,M8.G.2,Analyze,4,4.782,,False,hard
+Q0280,Compare sphere and cone. How are they alike and how are they different?,Math,8,M8.G.2,Analyze,2,3.805,,False,hard
+Q0281,"Analyze the relationship between sphere and volume in volume of cylinders, cones and spheres.",Math,8,M8.G.2,Analyze,2,3.831,Gr8 volume,False,hard
+Q0282,"Two students solved ""Find the volume of a sphere with radius 2 m. Leave your answer in terms of π."" using different methods. Judge which method is more efficient and justify your choice.",Math,8,M8.G.2,Evaluate,5,7.453,m8.g.2,False,hard
+Q0283,"Critique this reasoning: ""a cone and a cylinder with the same base and height have the same volume."" Is it correct? Defend your decision with evidence about volume of cylinders, cones and spheres.",Math,8,M8.G.2,Evaluate,3,4.617,M8.G.2,False,hard
+Q0284,"Design your own word problem that requires volume of cylinders, cones and spheres, then write a complete solution.",Math,8,M8.G.2,Create,4,6.531,M8.G.2,False,hard
+Q0285,Which term describes the following: a positive association means both variables tend to increase together?,Math,8,M8.SP.1,Remember,1,1.355,m8.sp.1,False,easy
+Q0286,Recall the definition of scatter plot and write it down.,Math,8,M8.SP.1,Remember,1,1.598,SP.1,False,easy
+Q0287,Recall the definition of positive association and write it down.,Math,8,M8.SP.1,Remember,1,1.164,,False,easy
+Q0288,Define the term 'line of best fit'.,Math,8,M8.SP.1,Remember,1,1.548,,False,easy
+Q0289,Explain in your own words why a positive association means both variables tend to increase together.,Math,8,M8.SP.1,Understand,1,1.851,M8.SP.1,False,easy
+Q0290,"What happens to bivariate data in this situation, and why? Plot the bivariate data (1, 4), (2, 6), (3, 11), (4, 12) on a scatter plot and describe the association.",Math,8,M8.SP.1,Understand,3,3.082,Gr8 scatter,False,medium
+Q0291,"Use what you know about scatter plots and lines of fit to solve: Plot the bivariate data (1, 5), (2, 5), (3, 9), (4, 14) on a scatter plot and describe the association.",Math,8,M8.SP.1,Apply,2,3.508,m8.sp.1,False,medium
+Q0292,"plot the bivariate data (1, 2), (2, 5), (3, 9), (4, 12) on a scatter plot and describe the association.",Math,8,M8.SP.1,Apply,2,3.641,M9.A.2,False,medium
+Q0293,A line of fit for hours studied x and test score y is y = 5x + 56. Predict the score for 3 hours of study. Show your work.,Math,8,M8.SP.1,Apply,1,2.265,,False,medium
+Q0294,"Explain how you would solve this, then solve it: Plot the bivariate data (1, 3), (2, 7), (3, 8), (4, 13) on a scatter plot and describe the association.",Math,8,M8.SP.1,Apply,2,3.197,Gr8 scatter,False,medium
+Q0295,"Explain how you would solve this, then solve it: Plot the bivariate data (1, 5), (2, 5), (3, 8), (4, 14) on a scatter plot and describe the association.",Math,8,M8.SP.1,Apply,2,3.355,,False,medium
+Q0296,Analyze the relationship between positive association and line of best fit in scatter plots and lines of fit.,Math,8,M8.SP.1,Analyze,2,3.933,M8.SP.1,False,hard
+Q0297,What pattern do you notice when you examine several examples of line of best fit? Break the problem into parts: A line of fit for hours studied x and test score y is y = 4x + 50. Predict the score for 6 hours of study.,Math,8,M8.SP.1,Analyze,3,5.0,m8.sp.1,False,hard
+Q0298,Is it reasonable to say that a line of fit must pass through every data point? Explain your thinking.,Math,8,M8.SP.1,Evaluate,3,5.777,S8.PS.1,False,hard
+Q0299,Define the term 'substitution method'.,Math,9,M9.A.1,Remember,1,1.741,A.1,False,easy
+Q0300,What is meant by elimination method?,Math,9,M9.A.1,Remember,1,1.859,,False,easy
+Q0301,Identify the elimination method in this problem: Solve the system x + y = 19 and x − y = 4 by elimination.,Math,9,M9.A.1,Remember,4,2.857,,False,medium
+Q0302,Which statement best describes system of linear equations? Explain your choice.,Math,9,M9.A.1,Understand,1,1.728,,False,easy
+Q0303,Explain in your own words why parallel lines give a system with no solution.,Math,9,M9.A.1,Understand,1,1.548,,False,easy
+Q0304,Interpret this statement for a younger student: 'the solution of a system is the point where the lines intersect'.,Math,9,M9.A.1,Understand,1,2.62,,False,medium
+Q0305,Summarize how systems of linear equations works in two or three sentences.,Math,9,M9.A.1,Understand,1,2.051,A.1,False,easy
+Q0306,Give an example that illustrates substitution method.,Math,9,M9.A.1,Understand,1,1.184,M8.G.2,False,easy
+Q0307,Describe what substitution method means when working with systems of linear equations.,Math,9,M9.A.1,Understand,1,1.907,,False,easy
+Q0308,solve the system x + y = 13 and x − y = 3 by elimination. Show your work.,Math,9,M9.A.1,Apply,3,4.659,,False,hard
+Q0309,describe the steps and find the answer: Tickets cost $5 for children and $7 for adults. 60 tickets earned $377. Write and solve a system of equations using substitution.,Math,9,M9.A.1,Apply,4,3.977,,False,hard
+Q0310,solve the system x + y = 15 and x − y = 6 by elimination. Show your work.,Math,9,M9.A.1,Apply,3,4.694,m9.a.1,False,hard
+Q0311,Tickets cost $5 for children and $8 for adults. 46 tickets earned $407. Write and solve a system of equations using substitution.,Math,9,M9.A.1,Apply,4,4.603,Gr9 systems,False,hard
+Q0312,Tickets cost $4 for children and $11 for adults. 40 tickets earned $475. Write and solve a system of equations using substitution.,Math,9,M9.A.1,Apply,4,4.425,Gr9 systems,False,hard
+Q0313,"For homework, tickets cost $5 for children and $9 for adults. 35 tickets earned $438. Write and solve a system of equations using substitution. Show your work.",Math,9,M9.A.1,Apply,4,4.896,A.1,False,hard
+Q0314,Use what you know about systems of linear equations to solve: Solve the system x + y = 20 and x − y = 6 by elimination.,Math,9,M9.A.1,Apply,3,4.68,,False,hard
+Q0315,Solve the system x + y = 15 and x − y = 4 by elimination.,Math,9,M9.A.1,Apply,3,3.468,M9.A.1,False,medium
+Q0316,Solve the system x + y = 18 and x − y = 6 by elimination.,Math,9,M9.A.1,Apply,3,4.349,m9.a.1,False,hard
+Q0317,Tickets cost $4 for children and $9 for adults. 33 tickets earned $281. Write and solve a system of equations using substitution.,Math,9,M9.A.1,Apply,4,4.753,M9.A.1,False,hard
+Q0318,Which information in this problem is not needed? Tickets cost $5 for children and $10 for adults. 43 tickets earned $432. Write and solve a system of equations using substitution.,Math,9,M9.A.1,Analyze,6,6.814,A.1,False,hard
+Q0319,Differentiate between substitution method and elimination method using an example of each.,Math,9,M9.A.1,Analyze,2,4.428,,False,hard
+Q0320,Differentiate between elimination method and system of linear equations using an example of each.,Math,9,M9.A.1,Analyze,2,3.208,A.1,False,medium
+Q0321,"Two students solved ""Solve the system x + y = 17 and x − y = 4 by elimination."" using different methods. Judge which method is more efficient and justify your choice.",Math,9,M9.A.1,Evaluate,6,7.331,M9.A.1,False,hard
+Q0322,Identify the difference of squares in this problem: Factor x^2 + 3x + 2 completely.,Math,9,M9.A.2,Understand,3,3.281,A.2,True,medium
+Q0323,Name the vocabulary word: quadratic expression or zero of a function? Identify which one matches 'x^2 − a^2 factors as (x − a)(x + a)'.,Math,9,M9.A.2,Remember,1,2.201,,False,easy
+Q0324,Recall the definition of trinomial and write it down.,Math,9,M9.A.2,Remember,1,1.784,,False,easy
+Q0325,"What happens to zero of a function in this situation, and why? Factor x^2 − 4 and find the zeros of the quadratic.",Math,9,M9.A.2,Understand,4,4.04,Gr9 factoring,False,hard
+Q0326,"What happens to trinomial in this situation, and why? Factor x^2 − 25 and find the zeros of the quadratic.",Math,9,M9.A.2,Understand,4,3.603,,False,medium
+Q0327,Why is it true that x^2 − a^2 factors as (x − a)(x + a)? Explain.,Math,9,M9.A.2,Understand,1,1.856,m9.a.2,False,easy
+Q0328,Describe the steps and find the answer: Factor x^2 − 81 and find the zeros of the quadratic.,Math,9,M9.A.2,Apply,3,4.114,,False,hard
+Q0329,Factor x^2 − 144 and find the zeros of the quadratic. Show your work.,Math,9,M9.A.2,Apply,3,4.018,,False,hard
+Q0330,Use what you know about factoring quadratic expressions to solve: Factor x^2 − 16 and find the zeros of the quadratic.,Math,9,M9.A.2,Apply,3,4.205,M9.A.2,False,hard
+Q0331,Factor x^2 − 16 and find the zeros of the quadratic. Show your work.,Math,9,M9.A.2,Analyze,3,4.374,,True,hard
+Q0332,Factor x^2 + 12x + 35 completely.,Math,9,M9.A.2,Apply,2,2.847,m9.a.2,False,medium
+Q0333,Use what you know about factoring quadratic expressions to solve: Factor x^2 + 4x + 3 completely.,Math,9,M9.A.2,Apply,2,3.408,,False,medium
+Q0334,"Explain how you would solve this, then solve it: Factor x^2 + 3x + 2 completely.",Math,9,M9.A.2,Apply,2,3.184,A.2,False,medium
+Q0335,Use what you know about factoring quadratic expressions to solve: Factor x^2 + 7x + 6 completely.,Math,9,M9.A.2,Apply,2,3.052,S6.LS.1,False,medium
+Q0336,Analyze the relationship between quadratic expression and trinomial in factoring quadratic expressions.,Math,9,M9.A.2,Analyze,2,3.803,,False,hard
+Q0337,Develop a method to check answers for problems about factoring quadratic expressions and produce one worked example.,Math,9,M9.A.2,Create,4,6.218,,False,hard
+Q0338,"Write an original problem similar to ""Factor x^2 − 64 and find the zeros of the quadratic."" but with a new context, and construct an answer key.",Math,9,M9.A.2,Create,7,8.394,M7.G.1,False,hard
+Q0339,Suppose you had to teach trinomial with only everyday objects. Describe the activity you would make up.,Math,9,M9.A.2,Create,4,6.223,,False,hard
+Q0340,Name the vocabulary word: exponential decay or growth factor? Identify which one matches 'exponential growth multiplies by the same factor each period'.,Math,9,M9.F.1,Remember,1,1.077,Gr9 exponential,False,easy
+Q0341,Name the vocabulary word: growth factor or exponential growth? Identify which one matches 'exponential growth multiplies by the same factor each period'.,Math,9,M9.F.1,Remember,1,2.48,M9.F.1,False,medium
+Q0342,Identify the initial value in this problem: A bacteria culture starts with 504 cells and doubles every hour. Write an exponential function and find the number of cells after 4 hours.,Math,9,M9.F.1,Remember,4,3.76,F.1,False,hard
+Q0343,Describe what exponential growth means when working with exponential growth and decay.,Math,9,M9.F.1,Understand,1,2.383,M9.F.1,False,medium
+Q0344,Describe what exponential decay means when working with exponential growth and decay.,Math,9,M9.F.1,Understand,1,2.904,,False,medium
+Q0345,Why is it true that linear change adds the same amount each period? Explain.,Math,9,M9.F.1,Understand,1,1.8,F.1,False,easy
+Q0346,Summarize how exponential growth and decay works in two or three sentences.,Math,9,M9.F.1,Understand,1,2.037,M9.F.1,False,easy
+Q0347,"What happens to initial value in this situation, and why? A bacteria culture starts with 395 cells and doubles every hour. Write an exponential function and find the number of cells after 3 hours.",Math,9,M9.F.1,Understand,4,4.548,,False,hard
+Q0348,Which statement best describes exponential decay? Explain your choice.,Math,9,M9.F.1,Understand,1,2.053,,False,easy
+Q0349,"Explain how you would solve this, then solve it: A car worth $21000 loses 20% of its value each year. Write an exponential decay model and find its value after 4 years.",Math,9,M9.F.1,Apply,4,4.958,,False,hard
+Q0350,a bacteria culture starts with 125 cells and doubles every hour. Write an exponential function and find the number of cells after 6 hours.,Math,9,M9.F.1,Apply,3,3.807,F.1,False,hard
+Q0351,A car worth $15000 loses 10% of its value each year. Write an exponential decay model and find its value after 4 years.,Math,9,M9.F.1,Apply,4,4.328,M8.EE.2,False,hard
+Q0352,A car worth $39000 loses 10% of its value each year. Write an exponential decay model and find its value after 4 years.,Math,9,M9.F.1,Apply,4,4.812,m9.f.1,False,hard
+Q0353,A car worth $34000 loses 12% of its value each year. Write an exponential decay model and find its value after 4 years. Show your work.,Math,9,M9.F.1,Apply,4,5.738,,False,hard
+Q0354,Use what you know about exponential growth and decay to solve: A car worth $31000 loses 10% of its value each year. Write an exponential decay model and find its value after 2 years.,Math,9,M9.F.1,Apply,4,4.573,M9.F.1,False,hard
+Q0355,Compare growth factor and exponential growth. How are they alike and how are they different?,Math,9,M9.F.1,Analyze,2,4.435,F.1,False,hard
+Q0356,What pattern do you notice when you examine several examples of growth factor? Break the problem into parts: A bacteria culture starts with 296 cells and doubles every hour. Write an exponential function and find the number of cells after 3 hours.,Math,9,M9.F.1,Analyze,5,6.689,M7.EE.1,False,hard
+Q0357,Analyze the relationship between exponential decay and initial value in exponential growth and decay.,Math,9,M9.F.1,Analyze,2,3.809,,False,hard
+Q0358,A classmate claims that exponential decay eventually reaches exactly zero. Do you agree or disagree? Justify your answer.,Math,9,M9.F.1,Evaluate,3,5.108,,False,hard
+Q0359,Suppose you had to teach initial value with only everyday objects. Describe the activity you would make up.,Math,9,M9.F.1,Create,4,5.579,,False,hard
+Q0360,"Write an original problem similar to ""A bacteria culture starts with 620 cells and doubles every hour. Write an exponential function and find the number of cells after 3 hours."" but with a new context, and construct an answer key.",Math,9,M9.F.1,Create,7,8.292,,False,hard
+Q0361,What is meant by state of matter?,Science,6,S6.PS.1,Remember,1,1.021,S6.PS.1,False,easy
+Q0362,Recall the definition of particle motion and write it down.,Science,6,S6.PS.1,Remember,1,0.343,,False,easy
+Q0363,"Identify the particle motion in this problem: Draw particle diagrams for water as a solid, liquid and gas and label how particle motion changes when thermal energy is added.",Science,6,S6.PS.1,Remember,3,2.149,,False,easy
+Q0364,"Identify the melting point in this problem: Draw particle diagrams for water as a solid, liquid and gas and label how particle motion changes when thermal energy is added.",Science,6,S6.PS.1,Remember,3,2.891,,False,medium
+Q0365,State the rule that says adding thermal energy can change a solid into a liquid. Fill in the missing word: adding ____ energy can change a solid into a liquid.,Science,6,S6.PS.1,Remember,1,1.349,S6.PS.1,False,easy
+Q0366,Describe what melting point means when working with particle model of matter.,Science,6,S6.PS.1,Understand,1,1.284,,False,easy
+Q0367,Explain in your own words why adding thermal energy can change a solid into a liquid.,Science,6,S6.PS.1,Understand,1,1.178,,False,easy
+Q0368,Paraphrase the idea that adding thermal energy can change a solid into a liquid.,Science,6,S6.PS.1,Understand,1,2.04,Gr6 particle,False,easy
+Q0369,"Use what you know about particle model of matter to solve: Draw particle diagrams for water as a solid, liquid and gas and label how particle motion changes when thermal energy is added.",Science,6,S6.PS.1,Apply,2,2.38,S6.PS.1,False,medium
+Q0370,"Draw particle diagrams for water as a solid, liquid and gas and label how particle motion changes when thermal energy is added.",Science,6,S6.PS.1,Apply,2,2.998,,False,medium
+Q0371,A substance has a melting point of -14°C and a boiling point of 117°C. What state of matter is it at -21°C?,Science,6,S6.PS.1,Apply,2,3.077,S6.PS.1,False,medium
+Q0372,Use what you know about particle model of matter to solve: A substance has a melting point of 20°C and a boiling point of 88°C. What state of matter is it at 202°C?,Science,6,S6.PS.1,Apply,2,2.448,Gr6 particle,False,medium
+Q0373,"A student answered this problem: ""A substance has a melting point of -8°C and a boiling point of 133°C. What state of matter is it at -21°C?"" The student's work skipped a step. Examine the work and identify where the reasoning breaks down.",Science,6,S6.PS.1,Analyze,4,3.878,,False,hard
+Q0374,Compare state of matter and particle motion. How are they alike and how are they different?,Science,6,S6.PS.1,Analyze,2,3.787,M6.NS.1,False,hard
+Q0375,Differentiate between thermal energy and particle motion using an example of each.,Science,6,S6.PS.1,Analyze,2,2.869,S6.PS.1,False,medium
+Q0376,Assess the statement: 'when ice melts the water molecules change into a new substance'. Support your evaluation with an example.,Science,6,S6.PS.1,Evaluate,3,4.889,,False,hard
+Q0377,Which term describes the following: all living things are made of one or more cells?,Science,6,S6.LS.1,Remember,1,0.809,LS.1,False,easy
+Q0378,Define the term 'chloroplast'.,Science,6,S6.LS.1,Remember,1,0.178,S6.LS.1,False,easy
+Q0379,What is the chloroplast? Choose the correct description.,Science,6,S6.LS.1,Remember,1,0.79,LS.1,False,easy
+Q0380,Explain in your own words why all living things are made of one or more cells.,Science,6,S6.LS.1,Understand,1,1.166,,False,easy
+Q0381,Summarize how cells as the basic unit of life works in two or three sentences.,Science,6,S6.LS.1,Understand,1,1.25,,False,easy
+Q0382,Give an example that illustrates chloroplast.,Science,6,S6.LS.1,Understand,1,1.902,,False,easy
+Q0383,"What happens to cell membrane in this situation, and why? A cell is 55 micrometers wide. Viewed at 400x magnification, how wide does it appear in millimeters?",Science,6,S6.LS.1,Remember,4,3.564,S6.LS.1,True,medium
+Q0384,Describe what cell membrane means when working with cells as the basic unit of life.,Science,6,S6.LS.1,Understand,1,1.797,M6.G.1,False,easy
+Q0385,Under a microscope a sample shows cells with a rigid outer wall and green organelles at 40x magnification. Identify whether the cells are plant or animal cells.,Science,6,S6.LS.1,Apply,2,2.281,S6.LS.1,False,medium
+Q0386,"For homework, use what you know about cells as the basic unit of life to solve: Under a microscope a sample shows cells with a rigid outer wall and green organelles at 100x magnification. Identify whether the cells are plant or animal cells.",Science,6,S6.LS.1,Apply,2,3.133,M8.SP.1,False,medium
+Q0387,"Explain how you would solve this, then solve it: Under a microscope a sample shows cells with a rigid outer wall and green organelles at 100x magnification. Identify whether the cells are plant or animal cells.",Science,6,S6.LS.1,Understand,2,2.929,Gr6 cells,True,medium
+Q0388,"For homework, a cell is 55 micrometers wide. Viewed at 400x magnification, how wide does it appear in millimeters?",Science,6,S6.LS.1,Apply,3,3.051,,False,medium
+Q0389,Use what you know about cells as the basic unit of life to solve: Under a microscope a sample shows cells with a rigid outer wall and green organelles at 100x magnification. Identify whether the cells are plant or animal cells.,Science,6,S6.LS.1,Apply,2,2.585,s6.ls.1,False,medium
+Q0390,"A cell is 35 micrometers wide. Viewed at 400x magnification, how wide does it appear in millimeters? Show your work.",Science,6,S6.LS.1,Apply,3,3.869,LS.1,False,hard
+Q0391,"Explain how you would solve this, then solve it: A cell is 56 micrometers wide. Viewed at 400x magnification, how wide does it appear in millimeters?",Science,6,S6.LS.1,Apply,3,3.54,LS.1,False,medium
+Q0392,"A student answered this problem: ""A cell is 32 micrometers wide. Viewed at 100x magnification, how wide does it appear in millimeters?"" The student's work skipped a step. Examine the work and identify where the reasoning breaks down.",Science,6,S6.LS.1,Analyze,5,5.395,LS.1,False,hard
+Q0393,"Explain why the answer to ""A cell is 16 micrometers wide. Viewed at 100x magnification, how wide does it appear in millimeters?"" would change if one of the numbers were doubled.",Science,6,S6.LS.1,Analyze,5,5.22,M7.EE.1,False,hard
+Q0394,Decide whether this conclusion is valid and argue your position: animal cells have chloroplasts to make food.,Science,6,S6.LS.1,Evaluate,3,4.62,LS.1,False,hard
+Q0395,Assess the statement: 'animal cells have chloroplasts to make food'. Support your evaluation with an example.,Science,6,S6.LS.1,Evaluate,3,4.001,,False,hard
+Q0396,Create a poster or model that teaches a younger student about cell wall and nucleus.,Science,6,S6.LS.1,Create,4,5.487,S6.LS.1,False,hard
+Q0397,State the rule that says energy from the sun drives evaporation. Fill in the missing word: energy from the sun drives ____.,Science,6,S6.ES.1,Remember,1,0.519,Gr6 the,False,easy
+Q0398,Define the term 'evaporation'.,Science,6,S6.ES.1,Remember,1,1.009,S6.ES.1,False,easy
+Q0399,What is meant by evaporation?,Science,6,S6.ES.1,Remember,1,0.999,,False,easy
+Q0400,What is the precipitation? Choose the correct description.,Science,6,S6.ES.1,Remember,1,0.742,,False,easy
+Q0401,List two key words used when studying the water cycle.,Science,6,S6.ES.1,Remember,1,0.428,,False,easy
+Q0402,Paraphrase the idea that condensation forms clouds when water vapor cools.,Science,6,S6.ES.1,Understand,1,1.26,ES.1,False,easy
+Q0403,Which statement best describes runoff? Explain your choice.,Science,6,S6.ES.1,Understand,1,2.548,,False,medium
+Q0404,Explain in your own words why energy from the sun drives evaporation.,Science,6,S6.ES.1,Remember,1,1.391,,True,easy
+Q0405,Give an example that illustrates precipitation.,Science,6,S6.ES.1,Understand,1,1.104,Gr6 the,False,easy
+Q0406,"Use what you know about the water cycle to solve: Label the evaporation, condensation, precipitation and runoff steps on a diagram of a lake and a mountain.",Science,6,S6.ES.1,Apply,1,2.49,S6.ES.1,False,medium
+Q0407,Use what you know about the water cycle to solve: A puddle holds 9 liters of water and loses 1 liters per hour to evaporation on a sunny day. How long until it is dry?,Science,6,S6.ES.1,Apply,2,2.696,S6.ES.1,False,medium
+Q0408,a puddle holds 8 liters of water and loses 1.5 liters per hour to evaporation on a sunny day. How long until it is dry? Show your work.,Science,6,S6.ES.1,Apply,2,3.195,M8.EE.2,False,medium
+Q0409,A puddle holds 4 liters of water and loses 1 liters per hour to evaporation on a sunny day. How long until it is dry?,Science,6,S6.ES.1,Apply,2,2.84,s6.es.1,False,medium
+Q0410,"Label the evaporation, condensation, precipitation and runoff steps on a diagram of a lake and a mountain.",Science,6,S6.ES.1,Apply,1,2.491,M8.EE.1,False,medium
+Q0411,Use what you know about the water cycle to solve: A puddle holds 3 liters of water and loses 0.5 liters per hour to evaporation on a sunny day. How long until it is dry?,Science,6,S6.ES.1,Apply,2,3.872,Gr6 the,False,hard
+Q0412,"During a school fair, explain how you would solve this, then solve it: Label the evaporation, condensation, precipitation and runoff steps on a diagram of a lake and a mountain.",Science,6,S6.ES.1,Apply,1,1.693,,False,easy
+Q0413,Analyze the relationship between evaporation and runoff in the water cycle.,Science,6,S6.ES.1,Analyze,2,3.761,,False,hard
+Q0414,Compare precipitation and evaporation. How are they alike and how are they different?,Science,6,S6.ES.1,Analyze,2,2.846,S6.ES.1,False,medium
+Q0415,Assess the statement: 'clouds are made of water vapor gas'. Support your evaluation with an example.,Science,6,S6.ES.1,Evaluate,3,4.973,ES.1,False,hard
+Q0416,Suppose you had to teach condensation with only everyday objects. Describe the activity you would make up.,Science,6,S6.ES.1,Create,4,6.094,M9.A.2,False,hard
+Q0417,Define the term 'cold front'.,Science,6,S6.ES.2,Remember,1,0.421,Gr6 weather,False,easy
+Q0418,Which term describes the following: falling air pressure usually signals stormy weather?,Science,6,S6.ES.2,Remember,1,1.263,M9.A.2,False,easy
+Q0419,Which term describes the following: a cold front often brings sudden storms?,Science,6,S6.ES.2,Remember,1,0.409,,False,easy
+Q0420,Which statement best describes air pressure? Explain your choice.,Science,6,S6.ES.2,Understand,1,1.69,,False,easy
+Q0421,Paraphrase the idea that a cold front often brings sudden storms.,Science,6,S6.ES.2,Understand,1,2.149,Gr6 weather,False,easy
+Q0422,Describe what cold front means when working with weather and air masses.,Science,6,S6.ES.2,Understand,1,1.023,ES.2,False,easy
+Q0423,Use what you know about weather and air masses to solve: A barometer reading drops from 1021 hPa to 996 hPa in one day. Predict the likely weather change.,Science,6,S6.ES.2,Apply,2,2.856,,False,medium
+Q0424,Use what you know about weather and air masses to solve: A barometer reading drops from 1025 hPa to 1003 hPa in one day. Predict the likely weather change.,Science,6,S6.ES.2,Apply,2,3.143,S6.ES.2,False,medium
+Q0425,Use what you know about weather and air masses to solve: A cold air mass at 2°C meets a warm humid air mass at 30°C. Describe the front that forms and forecast the weather.,Science,6,S6.ES.2,Apply,2,1.699,S6.ES.2,False,easy
+Q0426,a cold air mass at 6°C meets a warm humid air mass at 26°C. Describe the front that forms and forecast the weather.,Science,6,S6.ES.2,Apply,2,2.968,S6.ES.2,False,medium
+Q0427,Describe the steps and find the answer: A cold air mass at 4°C meets a warm humid air mass at 21°C. Describe the front that forms and forecast the weather.,Science,6,S6.ES.2,Apply,2,2.34,,False,medium
+Q0428,A cold air mass at 2°C meets a warm humid air mass at 30°C. Describe the front that forms and forecast the weather.,Science,6,S6.ES.2,Apply,2,3.309,ES.2,False,medium
+Q0429,A cold air mass at 5°C meets a warm humid air mass at 20°C. Describe the front that forms and forecast the weather. Show your work.,Science,6,S6.ES.2,Apply,2,2.292,,False,medium
+Q0430,"Explain how you would solve this, then solve it: A cold air mass at 8°C meets a warm humid air mass at 24°C. Describe the front that forms and forecast the weather.",Science,6,S6.ES.2,Apply,2,3.183,s6.es.2,False,medium
+Q0431,Use what you know about weather and air masses to solve: A cold air mass at 1°C meets a warm humid air mass at 29°C. Describe the front that forms and forecast the weather.,Science,6,S6.ES.2,Apply,2,2.779,M7.EE.1,False,medium
+Q0432,A cold air mass at 2°C meets a warm humid air mass at 20°C. Describe the front that forms and forecast the weather.,Science,6,S6.ES.2,Analyze,2,2.906,ES.2,True,medium
+Q0433,Analyze the relationship between air pressure and cold front in weather and air masses.,Science,6,S6.ES.2,Analyze,2,2.63,S6.ES.2,False,medium
+Q0434,Recall the definition of chemical change and write it down.,Science,7,S7.PS.1,Remember,1,1.658,,False,easy
+Q0435,Why is it true that a color change or gas production can be evidence of a chemical reaction? Explain.,Science,7,S7.PS.1,Understand,1,1.912,S7.PS.1,False,easy
+Q0436,"What happens to product in this situation, and why? Burning 8 g of magnesium in oxygen produces 16 g of magnesium oxide. Use conservation of mass to find the mass of oxygen used.",Science,7,S7.PS.1,Understand,3,2.974,,False,medium
+Q0437,Why is it true that in a closed system the mass of reactants equals the mass of products? Explain.,Science,7,S7.PS.1,Apply,1,1.383,,True,easy
+Q0438,Give an example that illustrates reactant.,Science,7,S7.PS.1,Understand,1,1.688,S9.PS.1,False,easy
+Q0439,"In a sealed flask, 14 g of reactant A reacts completely with 23 g of reactant B. What is the total mass of the products? Show your work.",Science,7,S7.PS.1,Apply,1,2.312,s7.ps.1,False,medium
+Q0440,"In a sealed flask, 39 g of reactant A reacts completely with 24 g of reactant B. What is the total mass of the products? Show your work.",Science,7,S7.PS.1,Apply,1,2.691,S7.PS.1,False,medium
+Q0441,"Use what you know about chemical reactions and conservation of mass to solve: In a sealed flask, 26 g of reactant A reacts completely with 30 g of reactant B. What is the total mass of the products?",Science,7,S7.PS.1,Apply,1,2.751,S7.PS.1,False,medium
+Q0442,Burning 6 g of magnesium in oxygen produces 19 g of magnesium oxide. Use conservation of mass to find the mass of oxygen used. Show your work.,Science,7,S7.PS.1,Apply,2,2.595,S7.PS.1,False,medium
+Q0443,Describe the steps and find the answer: Burning 7 g of magnesium in oxygen produces 16 g of magnesium oxide. Use conservation of mass to find the mass of oxygen used.,Science,7,S7.PS.1,Apply,2,3.711,Gr7 chemical,False,medium
+Q0444,Burning 5 g of magnesium in oxygen produces 13 g of magnesium oxide. Use conservation of mass to find the mass of oxygen used.,Science,7,S7.PS.1,Apply,2,3.056,s7.ps.1,False,medium
+Q0445,use what you know about chemical reactions and conservation of mass to solve: Burning 12 g of magnesium in oxygen produces 19 g of magnesium oxide. Use conservation of mass to find the mass of oxygen used.,Science,7,S7.PS.1,Apply,2,2.846,s7.ps.1,False,medium
+Q0446,"Use what you know about chemical reactions and conservation of mass to solve: In a sealed flask, 22 g of reactant A reacts completely with 9 g of reactant B. What is the total mass of the products?",Science,7,S7.PS.1,Apply,1,3.069,Gr7 chemical,False,medium
+Q0447,"A student answered this problem: ""Burning 5 g of magnesium in oxygen produces 17 g of magnesium oxide. Use conservation of mass to find the mass of oxygen used."" The student's work skipped a step. Examine the work and identify where the reasoning breaks down.",Science,7,S7.PS.1,Analyze,4,4.705,PS.1,False,hard
+Q0448,Analyze the relationship between conservation of mass and reactant in chemical reactions and conservation of mass.,Science,7,S7.PS.1,Analyze,2,3.412,PS.1,False,medium
+Q0449,"Critique this reasoning: ""mass is destroyed when wood burns."" Is it correct? Defend your decision with evidence about chemical reactions and conservation of mass.",Science,7,S7.PS.1,Evaluate,3,4.645,S9.PS.3,False,hard
+Q0450,A classmate claims that dissolving sugar in water is a chemical reaction. Do you agree or disagree? Justify your answer.,Science,7,S7.PS.1,Evaluate,3,5.304,,False,hard
+Q0451,"Compose a short explanation, with a diagram you invent, that connects chemical change to chemical reactions and conservation of mass.",Science,7,S7.PS.1,Create,4,5.871,,False,hard
+Q0452,List two key words used when studying photosynthesis and cellular respiration.,Science,7,S7.LS.1,Remember,1,1.219,,False,easy
+Q0453,Define the term 'glucose'.,Science,7,S7.LS.1,Remember,1,0.878,,False,easy
+Q0454,Define the term 'mitochondria'.,Science,7,S7.LS.1,Remember,1,0.45,,False,easy
+Q0455,Identify the glucose in this problem: A plant in a sealed jar is placed in light for 5 hours. Predict how the amounts of oxygen and carbon dioxide in the jar change due to photosynthesis.,Science,7,S7.LS.1,Remember,3,2.49,LS.1,False,medium
+Q0456,Paraphrase the idea that photosynthesis uses light energy to make glucose from carbon dioxide and water.,Science,7,S7.LS.1,Understand,1,2.2,Gr7 photosynthesis,False,easy
+Q0457,Paraphrase the idea that cellular respiration releases energy from glucose in the mitochondria.,Science,7,S7.LS.1,Understand,1,1.085,,False,easy
+Q0458,"What happens to glucose in this situation, and why? An aquatic plant releases 9 bubbles of oxygen per minute at a lamp distance of 17 cm. Predict the bubble rate when the lamp is moved farther away and explain using photosynthesis.",Science,7,S7.LS.1,Understand,4,3.839,S7.LS.1,False,hard
+Q0459,Which statement best describes cellular respiration? Explain your choice.,Science,7,S7.LS.1,Understand,1,2.006,Gr7 photosynthesis,False,easy
+Q0460,Why is it true that photosynthesis uses light energy to make glucose from carbon dioxide and water? Explain.,Science,7,S7.LS.1,Understand,1,1.444,S7.LS.1,False,easy
+Q0461,an aquatic plant releases 16 bubbles of oxygen per minute at a lamp distance of 11 cm. Predict the bubble rate when the lamp is moved farther away and explain using photosynthesis.,Science,7,S7.LS.1,Apply,3,3.512,M6.RP.1,False,medium
+Q0462,An aquatic plant releases 9 bubbles of oxygen per minute at a lamp distance of 10 cm. Predict the bubble rate when the lamp is moved farther away and explain using photosynthesis.,Science,7,S7.LS.1,Apply,3,3.065,Gr7 photosynthesis,False,medium
+Q0463,an aquatic plant releases 7 bubbles of oxygen per minute at a lamp distance of 20 cm. Predict the bubble rate when the lamp is moved farther away and explain using photosynthesis. Show your work.,Science,7,S7.LS.1,Apply,3,3.912,S7.LS.1,False,hard
+Q0464,use what you know about photosynthesis and cellular respiration to solve: A plant in a sealed jar is placed in light for 2 hours. Predict how the amounts of oxygen and carbon dioxide in the jar change due to photosynthesis.,Science,7,S7.LS.1,Apply,2,4.091,,False,hard
+Q0465,"Explain how you would solve this, then solve it: An aquatic plant releases 18 bubbles of oxygen per minute at a lamp distance of 18 cm. Predict the bubble rate when the lamp is moved farther away and explain using photosynthesis.",Science,7,S7.LS.1,Apply,3,4.111,,False,hard
+Q0466,A plant in a sealed jar is placed in light for 6 hours. Predict how the amounts of oxygen and carbon dioxide in the jar change due to photosynthesis.,Science,7,S7.LS.1,Apply,2,2.672,s7.ls.1,False,medium
+Q0467,Differentiate between cellular respiration and photosynthesis using an example of each.,Science,7,S7.LS.1,Analyze,2,3.256,,False,medium
+Q0468,What pattern do you notice when you examine several examples of mitochondria? Break the problem into parts: An aquatic plant releases 19 bubbles of oxygen per minute at a lamp distance of 11 cm. Predict the bubble rate when the lamp is moved farther away and explain using photosynthesis.,Science,7,S7.LS.1,Analyze,5,6.14,S7.LS.1,False,hard
+Q0469,Assess the statement: 'plants get their food from the soil'. Support your evaluation with an example.,Science,7,S7.LS.1,Evaluate,3,5.277,S7.LS.1,False,hard
+Q0470,State the rule that says only about ten percent of energy passes to the next trophic level. Fill in the missing word: only about ten ____ of energy passes to the next trophic level.,Science,7,S7.LS.2,Remember,1,1.819,LS.2,False,easy
+Q0471,Why is it true that producers capture energy from sunlight? Explain.,Science,7,S7.LS.2,Understand,1,2.077,Gr7 food,False,easy
+Q0472,Explain in your own words why producers capture energy from sunlight.,Science,7,S7.LS.2,Understand,1,1.444,,False,easy
+Q0473,Describe what consumer means when working with food webs and energy flow in ecosystems.,Science,7,S7.LS.2,Understand,1,1.389,,False,easy
+Q0474,Summarize how food webs and energy flow in ecosystems works in two or three sentences.,Science,7,S7.LS.2,Understand,1,1.364,,False,easy
+Q0475,"In a pond food web, the number of frogs drops by 55%. Predict the effect on insects and herons in the ecosystem.",Science,7,S7.LS.2,Apply,2,2.631,,False,medium
+Q0476,"Grass in a meadow stores 30000 kJ of energy. Using the 10% rule, how much energy reaches the hawks at the fourth trophic level of the food chain?",Science,7,S7.LS.2,Apply,3,4.283,,False,hard
+Q0477,"For homework, use what you know about food webs and energy flow in ecosystems to solve: Grass in a meadow stores 29000 kJ of energy. Using the 10% rule, how much energy reaches the hawks at the fourth trophic level of the food chain?",Science,7,S7.LS.2,Apply,3,3.807,,False,hard
+Q0478,"For homework, describe the steps and find the answer: In a pond food web, the number of frogs drops by 69%. Predict the effect on insects and herons in the ecosystem.",Science,7,S7.LS.2,Apply,2,4.192,LS.2,False,hard
+Q0479,"Describe the steps and find the answer: Grass in a meadow stores 12000 kJ of energy. Using the 10% rule, how much energy reaches the hawks at the fourth trophic level of the food chain?",Science,7,S7.LS.2,Apply,3,4.439,M7.EE.1,False,hard
+Q0480,"For homework, in a pond food web, the number of frogs drops by 35%. Predict the effect on insects and herons in the ecosystem.",Science,7,S7.LS.2,Apply,2,3.413,LS.2,False,medium
+Q0481,"Critique this reasoning: ""removing a predator has no effect on producers."" Is it correct? Defend your decision with evidence about food webs and energy flow in ecosystems.",Science,7,S7.LS.2,Evaluate,3,4.34,Gr7 food,False,hard
+Q0482,"Critique this reasoning: ""energy is recycled in a food web just like matter."" Is it correct? Defend your decision with evidence about food webs and energy flow in ecosystems.",Science,7,S7.LS.2,Evaluate,3,4.868,S8.LS.1,False,hard
+Q0483,Assess the statement: 'energy is recycled in a food web just like matter'. Support your evaluation with an example.,Science,7,S7.LS.2,Evaluate,3,4.901,,False,hard
+Q0484,Suppose you had to teach energy pyramid with only everyday objects. Describe the activity you would make up.,Science,7,S7.LS.2,Create,4,5.647,LS.2,False,hard
+Q0485,Define the term 'igneous rock'.,Science,7,S7.ES.1,Remember,1,1.116,s7.es.1,False,easy
+Q0486,Recall the definition of igneous rock and write it down.,Science,7,S7.ES.1,Remember,1,1.391,S9.PS.1,False,easy
+Q0487,Identify the metamorphic rock in this problem: A rock sample has visible layers and contains fossil shells. Classify it in the rock cycle and explain how it formed.,Science,7,S7.ES.1,Remember,3,2.774,S7.ES.1,False,medium
+Q0488,Which statement best describes plate boundary? Explain your choice.,Science,7,S7.ES.1,Understand,1,2.093,,False,easy
+Q0489,Paraphrase the idea that igneous rock forms when magma or lava cools.,Science,7,S7.ES.1,Understand,1,1.531,,False,easy
+Q0490,a tectonic plate moves 6 cm per year. How many kilometers will it move in 1 million years? Show your work.,Science,7,S7.ES.1,Apply,3,3.952,M9.A.1,False,hard
+Q0491,A rock sample has visible layers and contains fossil shells. Classify it in the rock cycle and explain how it formed.,Science,7,S7.ES.1,Apply,2,3.249,,False,medium
+Q0492,Describe the steps and find the answer: A rock sample has visible layers and contains fossil shells. Classify it in the rock cycle and explain how it formed.,Science,7,S7.ES.1,Apply,2,3.61,s7.es.1,False,medium
+Q0493,Use what you know about plate tectonics and the rock cycle to solve: A rock sample has visible layers and contains fossil shells. Classify it in the rock cycle and explain how it formed.,Science,7,S7.ES.1,Apply,2,2.794,,False,medium
+Q0494,A rock sample has visible layers and contains fossil shells. Classify it in the rock cycle and explain how it formed. Show your work.,Science,7,S7.ES.1,Apply,2,3.083,,False,medium
+Q0495,"Organize the following ideas into a diagram that shows how they connect: igneous rock, plate boundary, plate tectonics and the rock cycle.",Science,7,S7.ES.1,Analyze,2,2.838,ES.1,False,medium
+Q0496,"Explain why the answer to ""A rock sample has visible layers and contains fossil shells. Classify it in the rock cycle and explain how it formed."" would change if one of the numbers were doubled.",Science,7,S7.ES.1,Analyze,4,4.831,,False,hard
+Q0497,Decide whether this conclusion is valid and argue your position: earthquakes only happen in the middle of plates.,Science,7,S7.ES.1,Evaluate,3,4.772,s7.es.1,False,hard
+Q0498,Identify the balanced forces in this problem: A box is pushed with 118 N while friction acts with 35 N. Its mass is 8 kg. Find the net force and acceleration.,Science,8,S8.PS.1,Remember,4,3.128,PS.1,False,medium
+Q0499,Define the term 'net force'.,Science,8,S8.PS.1,Remember,1,1.673,,False,easy
+Q0500,Identify the net force in this problem: A net force of 47 N acts on a 40 kg cart. Use F = ma to find its acceleration.,Science,8,S8.PS.1,Remember,3,2.562,,False,medium
+Q0501,Name the vocabulary word: inertia or net force? Identify which one matches 'acceleration equals net force divided by mass'.,Science,8,S8.PS.1,Remember,1,1.096,Gr8 forces,False,easy
+Q0502,List two key words used when studying forces and newton's laws.,Science,8,S8.PS.1,Understand,1,0.871,,True,easy
+Q0503,Why is it true that acceleration equals net force divided by mass? Explain.,Science,8,S8.PS.1,Understand,1,1.364,,False,easy
+Q0504,Give an example that illustrates acceleration.,Science,8,S8.PS.1,Understand,1,2.933,,False,medium
+Q0505,Interpret this statement for a younger student: 'balanced forces do not change an object's motion'.,Science,8,S8.PS.1,Understand,1,2.268,,False,medium
+Q0506,Paraphrase the idea that balanced forces do not change an object's motion.,Science,8,S8.PS.1,Understand,1,1.712,S8.PS.1,False,easy
+Q0507,Give an example that illustrates balanced forces.,Science,8,S8.PS.1,Understand,1,1.97,S8.PS.1,False,easy
+Q0508,A net force of 79 N acts on a 32 kg cart. Use F = ma to find its acceleration.,Science,8,S8.PS.1,Apply,2,3.25,S8.PS.1,False,medium
+Q0509,"Explain how you would solve this, then solve it: A box is pushed with 59 N while friction acts with 40 N. Its mass is 7 kg. Find the net force and acceleration.",Science,8,S8.PS.1,Analyze,3,3.621,s8.ps.1,True,medium
+Q0510,A box is pushed with 54 N while friction acts with 25 N. Its mass is 10 kg. Find the net force and acceleration.,Science,8,S8.PS.1,Apply,3,3.375,s8.ps.1,False,medium
+Q0511,Which information in this problem is not needed? A net force of 167 N acts on a 11 kg cart. Use F = ma to find its acceleration.,Science,8,S8.PS.1,Analyze,4,4.27,PS.1,False,hard
+Q0512,A classmate claims that an object needs a constant force to keep moving at constant speed. Do you agree or disagree? Justify your answer.,Science,8,S8.PS.1,Analyze,3,4.519,S8.PS.1,True,hard
+Q0513,Assess the statement: 'an object needs a constant force to keep moving at constant speed'. Support your evaluation with an example.,Science,8,S8.PS.1,Evaluate,3,4.541,,False,hard
+Q0514,Create a poster or model that teaches a younger student about acceleration and balanced forces.,Science,8,S8.PS.1,Create,4,5.218,S8.PS.1,False,hard
+Q0515,Plan an investigation to test the idea that acceleration equals net force divided by mass. Describe the steps and materials you would use.,Science,8,S8.PS.1,Create,4,7.407,M8.EE.2,False,hard
+Q0516,Give an example that illustrates kinetic energy.,Science,8,S8.PS.2,Understand,1,2.102,,False,easy
+Q0517,Explain in your own words why a roller coaster converts potential energy to kinetic energy as it descends.,Science,8,S8.PS.2,Understand,1,1.783,PS.2,False,easy
+Q0518,Paraphrase the idea that a roller coaster converts potential energy to kinetic energy as it descends.,Science,8,S8.PS.2,Understand,1,2.108,,False,easy
+Q0519,Describe what kinetic energy means when working with kinetic and potential energy.,Science,8,S8.PS.2,Understand,1,1.813,,False,easy
+Q0520,Describe the steps and find the answer: A 5 kg rock sits on a ledge 21 m high. Find its gravitational potential energy using PE = mgh with g = 9.8 m/s^2.,Science,8,S8.PS.2,Apply,2,3.363,,False,medium
+Q0521,Find the kinetic energy of a 9 kg object moving at 12 m/s using KE = 1/2 mv^2. Show your work.,Science,8,S8.PS.2,Apply,2,2.915,M7.SP.1,False,medium
+Q0522,Describe the steps and find the answer: A 3 kg rock sits on a ledge 3 m high. Find its gravitational potential energy using PE = mgh with g = 9.8 m/s^2.,Science,8,S8.PS.2,Apply,2,3.899,PS.2,False,hard
+Q0523,describe the steps and find the answer: Find the kinetic energy of a 14 kg object moving at 13 m/s using KE = 1/2 mv^2.,Science,8,S8.PS.2,Apply,2,3.278,,False,medium
+Q0524,Find the kinetic energy of a 29 kg object moving at 12 m/s using KE = 1/2 mv^2. Show your work.,Science,8,S8.PS.2,Understand,2,3.31,S8.PS.2,True,medium
+Q0525,A 1 kg rock sits on a ledge 17 m high. Find its gravitational potential energy using PE = mgh with g = 9.8 m/s^2. Show your work.,Science,8,S8.PS.2,Apply,2,3.36,,False,medium
+Q0526,Describe the steps and find the answer: A 5 kg rock sits on a ledge 27 m high. Find its gravitational potential energy using PE = mgh with g = 9.8 m/s^2.,Science,8,S8.PS.2,Apply,2,3.904,Gr8 kinetic,False,hard
+Q0527,"Organize the following ideas into a diagram that shows how they connect: energy transformation, gravitational potential energy, kinetic and potential energy.",Science,8,S8.PS.2,Analyze,2,3.243,S7.LS.2,False,medium
+Q0528,"Two students solved ""Find the kinetic energy of a 18 kg object moving at 4 m/s using KE = 1/2 mv^2."" using different methods. Judge which method is more efficient and justify your choice.",Science,8,S8.PS.2,Evaluate,5,5.944,S6.ES.2,False,hard
+Q0529,"Two students solved ""A 5 kg rock sits on a ledge 23 m high. Find its gravitational potential energy using PE = mgh with g = 9.8 m/s^2."" using different methods. Judge which method is more efficient and justify your choice.",Science,8,S8.PS.2,Evaluate,5,5.994,Gr8 kinetic,False,hard
+Q0530,What is meant by wavelength?,Science,8,S8.PS.3,Remember,1,1.858,PS.3,False,easy
+Q0531,Identify the frequency in this problem: A wave has a frequency of 26 Hz and a wavelength of 2 m. Find the wave speed.,Science,8,S8.PS.3,Remember,2,2.16,M7.SP.1,False,easy
+Q0532,Recall the definition of amplitude and write it down.,Science,8,S8.PS.3,Remember,1,0.868,Gr8 wave,False,easy
+Q0533,Paraphrase the idea that wave speed equals frequency times wavelength.,Science,8,S8.PS.3,Understand,1,1.896,,False,easy
+Q0534,Which statement best describes wave speed? Explain your choice.,Science,8,S8.PS.3,Understand,1,2.478,PS.3,False,medium
+Q0535,Which statement best describes amplitude? Explain your choice.,Science,8,S8.PS.3,Understand,1,2.247,PS.3,False,medium
+Q0536,Which statement best describes wavelength? Explain your choice.,Science,8,S8.PS.3,Understand,1,1.299,S8.PS.3,False,easy
+Q0537,Describe the steps and find the answer: A wave has a frequency of 34 Hz and a wavelength of 7 m. Find the wave speed.,Science,8,S8.PS.3,Apply,1,2.134,,False,easy
+Q0538,A sound wave travels at 340 m/s with a frequency of 680 Hz. What is its wavelength? Show your work.,Science,8,S8.PS.3,Analyze,2,3.618,,True,medium
+Q0539,"Explain how you would solve this, then solve it: A wave has a frequency of 48 Hz and a wavelength of 1 m. Find the wave speed.",Science,8,S8.PS.3,Apply,1,2.446,,False,medium
+Q0540,a sound wave travels at 340 m/s with a frequency of 340 Hz. What is its wavelength?,Science,8,S8.PS.3,Apply,2,3.266,,False,medium
+Q0541,a sound wave travels at 340 m/s with a frequency of 850 Hz. What is its wavelength? Show your work.,Science,8,S8.PS.3,Apply,2,3.907,Gr8 wave,False,hard
+Q0542,A wave has a frequency of 17 Hz and a wavelength of 2 m. Find the wave speed. Show your work.,Science,8,S8.PS.3,Apply,1,2.443,S8.PS.3,False,medium
+Q0543,Which information in this problem is not needed? A sound wave travels at 340 m/s with a frequency of 170 Hz. What is its wavelength?,Science,8,S8.PS.3,Analyze,4,5.127,S8.PS.3,False,hard
+Q0544,Analyze the relationship between wave speed and wavelength in wave properties.,Science,8,S8.PS.3,Analyze,2,3.134,,False,medium
+Q0545,"Critique this reasoning: ""a higher frequency wave always travels faster."" Is it correct? Defend your decision with evidence about wave properties.",Science,8,S8.PS.3,Evaluate,3,5.194,S8.PS.3,False,hard
+Q0546,Define the term 'phenotype'.,Science,8,S8.LS.1,Remember,1,0.546,s8.ls.1,False,easy
+Q0547,What is meant by phenotype?,Science,8,S8.LS.1,Remember,1,1.202,s8.ls.1,False,easy
+Q0548,Identify the allele in this problem: In pea plants tall (T) is dominant over short (t). Use a Punnett square for a cross of Tt × Tt to find the probability of a short offspring.,Science,8,S8.LS.1,Understand,4,3.202,s8.ls.1,True,medium
+Q0549,Define the term 'genotype'.,Science,8,S8.LS.1,Remember,1,2.933,,False,medium
+Q0550,"What happens to Punnett square in this situation, and why? A heterozygous brown-eyed parent (Bb) and a blue-eyed parent (bb) have 4 children. Predict how many are expected to have blue eyes.",Science,8,S8.LS.1,Understand,4,3.473,Gr8 genetics,False,medium
+Q0551,Describe what allele means when working with genetics and inheritance.,Science,8,S8.LS.1,Understand,1,1.651,,False,easy
+Q0552,"Explain how you would solve this, then solve it: A heterozygous brown-eyed parent (Bb) and a blue-eyed parent (bb) have 4 children. Predict how many are expected to have blue eyes.",Science,8,S8.LS.1,Analyze,3,4.322,,True,hard
+Q0553,Use what you know about genetics and inheritance to solve: In pea plants tall (T) is dominant over short (t). Use a Punnett square for a cross of TT × tt to find the probability of a short offspring.,Science,8,S8.LS.1,Apply,3,3.732,,False,medium
+Q0554,"Explain how you would solve this, then solve it: A heterozygous brown-eyed parent (Bb) and a blue-eyed parent (bb) have 12 children. Predict how many are expected to have blue eyes.",Science,8,S8.LS.1,Apply,3,4.452,LS.1,False,hard
+Q0555,In pea plants tall (T) is dominant over short (t). Use a Punnett square for a cross of Tt × tt to find the probability of a short offspring.,Science,8,S8.LS.1,Apply,3,3.895,LS.1,False,hard
+Q0556,"Explain how you would solve this, then solve it: In pea plants tall (T) is dominant over short (t). Use a Punnett square for a cross of Tt × Tt to find the probability of a short offspring.",Science,8,S8.LS.1,Apply,3,4.169,S6.PS.1,False,hard
+Q0557,A heterozygous brown-eyed parent (Bb) and a blue-eyed parent (bb) have 8 children. Predict how many are expected to have blue eyes.,Science,8,S8.LS.1,Apply,3,4.39,,False,hard
+Q0558,Describe the steps and find the answer: A heterozygous brown-eyed parent (Bb) and a blue-eyed parent (bb) have 12 children. Predict how many are expected to have blue eyes.,Science,8,S8.LS.1,Apply,3,3.702,Gr8 genetics,False,medium
+Q0559,In pea plants tall (T) is dominant over short (t). Use a Punnett square for a cross of Tt × Tt to find the probability of a short offspring.,Science,8,S8.LS.1,Apply,3,3.18,,False,medium
+Q0560,"A student answered this problem: ""A heterozygous brown-eyed parent (Bb) and a blue-eyed parent (bb) have 4 children. Predict how many are expected to have blue eyes."" The student's work skipped a step. Examine the work and identify where the reasoning breaks down.",Science,8,S8.LS.1,Analyze,5,6.38,LS.1,False,hard
+Q0561,"Organize the following ideas into a diagram that shows how they connect: Punnett square, genotype, genetics and inheritance.",Science,8,S8.LS.1,Analyze,2,4.421,,False,hard
+Q0562,Analyze the relationship between phenotype and Punnett square in genetics and inheritance.,Science,8,S8.LS.1,Analyze,2,3.383,S8.LS.1,False,medium
+Q0563,Analyze the relationship between Punnett square and genotype in genetics and inheritance.,Science,8,S8.LS.1,Analyze,2,4.276,M7.RP.2,False,hard
+Q0564,"Critique this reasoning: ""dominant traits are always the most common in a population."" Is it correct? Defend your decision with evidence about genetics and inheritance.",Science,8,S8.LS.1,Evaluate,3,5.002,S8.LS.1,False,hard
+Q0565,Is it reasonable to say that dominant traits are always the most common in a population? Explain your thinking.,Science,8,S8.LS.1,Evaluate,3,5.186,,False,hard
+Q0566,A classmate claims that dominant traits are always the most common in a population. Do you agree or disagree? Justify your answer.,Science,8,S8.LS.1,Create,3,4.895,,True,hard
+Q0567,"Design your own word problem that requires genetics and inheritance, then write a complete solution.",Science,8,S8.LS.1,Evaluate,4,6.422,S8.LS.1,True,hard
+Q0568,"Compose a short explanation, with a diagram you invent, that connects genotype to genetics and inheritance.",Science,8,S8.LS.1,Create,4,6.04,,False,hard
+Q0569,State the rule that says gravity keeps the planets in orbit around the sun. Fill in the missing word: ____ keeps the planets in orbit around the sun.,Science,8,S8.ES.1,Remember,1,1.599,M6.EE.2,False,easy
+Q0570,What is meant by axial tilt?,Science,8,S8.ES.1,Understand,1,1.047,s8.es.1,True,easy
+Q0571,Identify the axial tilt in this problem: Sunlight takes about 8.3 minutes to reach Earth. Light travels about 299800 km/s. Estimate the Earth-sun distance in the solar system.,Science,8,S8.ES.1,Remember,4,3.71,M9.A.1,False,medium
+Q0572,"List two key words used when studying earth, moon and solar system.",Science,8,S8.ES.1,Remember,1,1.545,S8.ES.1,False,easy
+Q0573,Paraphrase the idea that seasons are caused by the tilt of Earth's axis.,Science,8,S8.ES.1,Understand,1,1.069,S8.ES.1,False,easy
+Q0574,Why is it true that seasons are caused by the tilt of Earth's axis? Explain.,Science,8,S8.ES.1,Understand,1,2.07,,False,easy
+Q0575,Why is it true that gravity keeps the planets in orbit around the sun? Explain.,Science,8,S8.ES.1,Understand,1,1.248,ES.1,False,easy
+Q0576,Explain in your own words why seasons are caused by the tilt of Earth's axis.,Science,8,S8.ES.1,Understand,1,1.755,"Gr8 earth,",False,easy
+Q0577,Explain in your own words why gravity keeps the planets in orbit around the sun.,Science,8,S8.ES.1,Understand,1,2.562,ES.1,False,medium
+Q0578,Sunlight takes about 8.3 minutes to reach Earth. Light travels about 300000 km/s. Estimate the Earth-sun distance in the solar system. Show your work.,Science,8,S8.ES.1,Apply,3,3.617,,False,medium
+Q0579,"Use what you know about earth, moon and solar system to solve: Sunlight takes about 8.3 minutes to reach Earth. Light travels about 299800 km/s. Estimate the Earth-sun distance in the solar system.",Science,8,S8.ES.1,Apply,3,4.457,,False,hard
+Q0580,"use what you know about earth, moon and solar system to solve: The moon takes about 27 days to complete its cycle of phases. If today is a full moon, about how many days until the next new moon?",Science,8,S8.ES.1,Apply,2,3.832,S8.ES.1,False,hard
+Q0581,"Describe the steps and find the answer: The moon takes about 29 days to complete its cycle of phases. If today is a full moon, about how many days until the next new moon?",Science,8,S8.ES.1,Apply,2,4.024,ES.1,False,hard
+Q0582,"Analyze the relationship between lunar eclipse and moon phase in earth, moon and solar system.",Science,8,S8.ES.1,Analyze,2,3.985,,False,hard
+Q0583,A classmate claims that summer happens because Earth is closest to the sun. Do you agree or disagree? Justify your answer.,Science,8,S8.ES.1,Evaluate,3,4.552,ES.1,False,hard
+Q0584,Suppose you had to teach orbit with only everyday objects. Describe the activity you would make up.,Science,8,S8.ES.1,Create,4,4.794,s8.es.1,False,hard
+Q0585,List two key words used when studying atomic structure and the periodic table.,Science,9,S9.PS.1,Remember,1,1.506,,False,easy
+Q0586,Why is it true that the atomic number equals the number of protons? Explain.,Science,9,S9.PS.1,Understand,1,2.791,M7.RP.1,False,medium
+Q0587,Describe what mass number means when working with atomic structure and the periodic table.,Science,9,S9.PS.1,Understand,1,1.735,,False,easy
+Q0588,"What happens to valence electron in this situation, and why? Element X is in group 17 of the periodic table. Predict its number of valence electrons and whether it tends to gain or lose electrons.",Science,9,S9.PS.1,Understand,3,3.615,,False,medium
+Q0589,Use what you know about atomic structure and the periodic table to solve: Element X is in group 17 of the periodic table. Predict its number of valence electrons and whether it tends to gain or lose electrons.,Science,9,S9.PS.1,Apply,2,3.567,S7.LS.1,False,medium
+Q0590,Element X is in group 17 of the periodic table. Predict its number of valence electrons and whether it tends to gain or lose electrons.,Science,9,S9.PS.1,Apply,2,3.323,Gr9 atomic,False,medium
+Q0591,An atom has 17 protons and a mass number of 36. How many neutrons does it have? Show your work.,Science,9,S9.PS.1,Apply,1,2.831,Gr9 atomic,False,medium
+Q0592,Element X is in group 2 of the periodic table. Predict its number of valence electrons and whether it tends to gain or lose electrons.,Science,9,S9.PS.1,Apply,2,2.922,,False,medium
+Q0593,an atom has 4 protons and a mass number of 11. How many neutrons does it have? Show your work.,Science,9,S9.PS.1,Apply,1,2.252,,False,medium
+Q0594,Describe the steps and find the answer: Element X is in group 2 of the periodic table. Predict its number of valence electrons and whether it tends to gain or lose electrons.,Science,9,S9.PS.1,Apply,2,3.057,M9.A.2,False,medium
+Q0595,use what you know about atomic structure and the periodic table to solve: Element X is in group 2 of the periodic table. Predict its number of valence electrons and whether it tends to gain or lose electrons.,Science,9,S9.PS.1,Apply,2,3.636,,False,medium
+Q0596,"A student answered this problem: ""An atom has 22 protons and a mass number of 44. How many neutrons does it have?"" The student's work skipped a step. Examine the work and identify where the reasoning breaks down.",Science,9,S9.PS.1,Analyze,3,4.706,S6.LS.1,False,hard
+Q0597,Analyze the relationship between isotope and atomic number in atomic structure and the periodic table.,Science,9,S9.PS.1,Analyze,2,3.735,S9.PS.1,False,medium
+Q0598,"A student answered this problem: ""An atom has 24 protons and a mass number of 54. How many neutrons does it have?"" The student's work skipped a step. Examine the work and identify where the reasoning breaks down.",Science,9,S9.PS.1,Analyze,3,4.56,S6.ES.2,False,hard
+Q0599,Decide whether this conclusion is valid and argue your position: isotopes of an element have different numbers of protons.,Science,9,S9.PS.1,Evaluate,3,5.309,s9.ps.1,False,hard
+Q0600,A classmate claims that isotopes of an element have different numbers of protons. Do you agree or disagree? Justify your answer.,Science,9,S9.PS.1,Evaluate,3,5.502,S9.PS.1,False,hard
+Q0601,A classmate claims that electrons account for most of an atom's mass. Do you agree or disagree? Justify your answer.,Science,9,S9.PS.1,Evaluate,3,4.596,s9.ps.1,False,hard
+Q0602,Plan an investigation to test the idea that elements in the same group have similar chemical properties. Describe the steps and materials you would use.,Science,9,S9.PS.1,Evaluate,4,6.253,PS.1,True,hard
+Q0603,Name the vocabulary word: Ohm's law or resistance? Identify which one matches 'voltage equals current times resistance'.,Science,9,S9.PS.2,Remember,1,1.212,M6.NS.1,False,easy
+Q0604,What is the Ohm's law? Choose the correct description.,Science,9,S9.PS.2,Remember,1,2.345,S9.PS.2,False,medium
+Q0605,Define the term 'resistance'.,Science,9,S9.PS.2,Remember,1,1.82,S9.PS.2,False,easy
+Q0606,Which statement best describes series circuit? Explain your choice.,Science,9,S9.PS.2,Understand,1,1.837,PS.2,False,easy
+Q0607,Describe what Ohm's law means when working with electric circuits.,Science,9,S9.PS.2,Understand,1,1.171,,False,easy
+Q0608,Paraphrase the idea that in a series circuit the current is the same through every component.,Science,9,S9.PS.2,Understand,1,2.443,PS.2,False,medium
+Q0609,Summarize how electric circuits works in two or three sentences.,Science,9,S9.PS.2,Understand,1,2.135,S8.PS.3,False,easy
+Q0610,A 9 V battery is connected to a 6 Ω resistor. Use Ohm's law to find the current.,Science,9,S9.PS.2,Apply,1,2.701,PS.2,False,medium
+Q0611,"A student answered this problem: ""Two resistors of 9 Ω and 6 Ω are connected in series to a 6 V source. Find the total resistance and the current in the circuit."" The student's work skipped a step. Examine the work and identify where the reasoning breaks down.",Science,9,S9.PS.2,Analyze,5,6.548,,False,hard
+Q0612,Which information in this problem is not needed? A 9 V battery is connected to a 6 Ω resistor. Use Ohm's law to find the current.,Science,9,S9.PS.2,Analyze,3,4.986,PS.2,False,hard
+Q0613,Assess the statement: 'adding more bulbs in series makes each bulb brighter'. Support your evaluation with an example.,Science,9,S9.PS.2,Evaluate,3,5.287,M8.SP.1,False,hard
+Q0614,Recall the definition of displacement method and write it down.,Science,9,S9.PS.3,Remember,1,2.091,,False,easy
+Q0615,Recall the definition of buoyancy and write it down.,Science,9,S9.PS.3,Remember,1,1.395,Gr9 density,False,easy
+Q0616,Recall the definition of g/cm^3 and write it down.,Science,9,S9.PS.3,Remember,1,1.287,S9.PS.3,False,easy
+Q0617,Interpret this statement for a younger student: 'an object less dense than water floats'.,Science,9,S9.PS.3,Understand,1,2.068,PS.3,False,easy
+Q0618,Paraphrase the idea that density is mass divided by volume.,Science,9,S9.PS.3,Understand,1,2.307,Gr9 density,False,medium
+Q0619,"What happens to buoyancy in this situation, and why? A block has a mass of 26 g and a volume of 79 cm^3. Find its density and predict whether it floats in water.",Science,9,S9.PS.3,Understand,3,3.544,PS.3,False,medium
+Q0620,Summarize how density works in two or three sentences.,Science,9,S9.PS.3,Understand,1,1.922,Gr9 density,False,easy
+Q0621,Paraphrase the idea that an object less dense than water floats.,Science,9,S9.PS.3,Understand,1,2.538,PS.3,False,medium
+Q0622,"What happens to g/cm^3 in this situation, and why? A stone is dropped into a graduated cylinder and the water level rises from 23 mL to 47 mL. Its mass is 109 g. Find its density using the displacement method.",Science,9,S9.PS.3,Understand,4,4.047,S9.PS.3,False,hard
+Q0623,"explain how you would solve this, then solve it: A block has a mass of 107 g and a volume of 36 cm^3. Find its density and predict whether it floats in water.",Science,9,S9.PS.3,Apply,2,3.461,,False,medium
+Q0624,Use what you know about density to solve: A block has a mass of 36 g and a volume of 24 cm^3. Find its density and predict whether it floats in water.,Science,9,S9.PS.3,Apply,2,3.73,,False,medium
+Q0625,"For homework, a block has a mass of 248 g and a volume of 17 cm^3. Find its density and predict whether it floats in water. Show your work.",Science,9,S9.PS.3,Apply,2,3.74,,False,medium
+Q0626,Use what you know about density to solve: A stone is dropped into a graduated cylinder and the water level rises from 21 mL to 26 mL. Its mass is 90 g. Find its density using the displacement method.,Science,9,S9.PS.3,Apply,3,4.619,S9.PS.3,False,hard
+Q0627,"Explain how you would solve this, then solve it: A stone is dropped into a graduated cylinder and the water level rises from 46 mL to 60 mL. Its mass is 113 g. Find its density using the displacement method.",Science,9,S9.PS.3,Apply,3,4.395,S9.PS.3,False,hard
+Q0628,Describe the steps and find the answer: A block has a mass of 192 g and a volume of 44 cm^3. Find its density and predict whether it floats in water.,Science,9,S9.PS.3,Apply,2,3.196,S7.ES.1,False,medium
+Q0629,A block has a mass of 293 g and a volume of 69 cm^3. Find its density and predict whether it floats in water.,Science,9,S9.PS.3,Apply,2,3.695,S9.PS.3,False,medium
+Q0630,Differentiate between displacement method and g/cm^3 using an example of each.,Science,9,S9.PS.3,Analyze,2,4.226,Gr9 density,False,hard
+Q0631,Differentiate between g/cm^3 and buoyancy using an example of each.,Science,9,S9.PS.3,Analyze,2,3.45,s9.ps.3,False,medium
+Q0632,Assess the statement: 'cutting a block in half halves its density'. Support your evaluation with an example.,Science,9,S9.PS.3,Evaluate,3,5.755,,False,hard
+Q0633,Assess the statement: 'heavy objects always sink and light objects always float'. Support your evaluation with an example.,Science,9,S9.PS.3,Evaluate,3,5.025,PS.3,False,hard
+Q0634,"Two students solved ""A block has a mass of 229 g and a volume of 80 cm^3. Find its density and predict whether it floats in water."" using different methods. Judge which method is more efficient and justify your choice.",Science,9,S9.PS.3,Evaluate,5,7.216,,False,hard
+Q0635,"Design your own word problem that requires density, then write a complete solution.",Science,9,S9.PS.3,Create,4,6.204,,False,hard
+Q0636,Suppose you had to teach g/cm^3 with only everyday objects. Describe the activity you would make up.,Science,9,S9.PS.3,Create,4,6.517,,False,hard
+Q0637,Which term describes the following: individuals with helpful traits are more likely to survive and reproduce?,Science,9,S9.LS.1,Remember,1,1.335,s9.ls.1,False,easy
+Q0638,Name the vocabulary word: adaptation or fitness? Identify which one matches 'natural selection acts on variation that already exists in a population'.,Science,9,S9.LS.1,Remember,1,2.105,S9.LS.1,False,easy
+Q0639,What is the fitness? Choose the correct description.,Science,9,S9.LS.1,Remember,1,1.371,Gr9 natural,False,easy
+Q0640,Describe the steps and find the answer: A bacteria population is exposed to an antibiotic and 4% survive. Use natural selection to predict the resistance of the next generation.,Science,9,S9.LS.1,Apply,2,5.031,,False,hard
+Q0641,"In a population of 889 beetles, 19% are green and the rest brown. Birds see green beetles more easily on brown bark. Predict how the percentage of green beetles changes over many generations by natural selection.",Science,9,S9.LS.1,Analyze,3,3.926,,True,hard
+Q0642,describe the steps and find the answer: A bacteria population is exposed to an antibiotic and 1% survive. Use natural selection to predict the resistance of the next generation.,Science,9,S9.LS.1,Apply,2,3.465,LS.1,False,medium
+Q0643,A bacteria population is exposed to an antibiotic and 4% survive. Use natural selection to predict the resistance of the next generation. Show your work.,Science,9,S9.LS.1,Apply,2,3.019,,False,medium
+Q0644,Describe the steps and find the answer: A bacteria population is exposed to an antibiotic and 2% survive. Use natural selection to predict the resistance of the next generation.,Science,9,S9.LS.1,Apply,2,3.71,S9.LS.1,False,medium
+Q0645,describe the steps and find the answer: A bacteria population is exposed to an antibiotic and 4% survive. Use natural selection to predict the resistance of the next generation.,Science,9,S9.LS.1,Apply,2,3.554,LS.1,False,medium
+Q0646,"A student answered this problem: ""In a population of 461 beetles, 10% are green and the rest brown. Birds see green beetles more easily on brown bark. Predict how the percentage of green beetles changes over many generations by natural selection."" The student's work skipped a step. Examine the work and identify where the reasoning breaks down.",Science,9,S9.LS.1,Analyze,5,6.782,,False,hard
+Q0647,Which information in this problem is not needed? A bacteria population is exposed to an antibiotic and 4% survive. Use natural selection to predict the resistance of the next generation.,Science,9,S9.LS.1,Analyze,4,5.011,M9.F.1,False,hard
+Q0648,Is it reasonable to say that natural selection always produces perfect organisms? Explain your thinking.,Science,9,S9.LS.1,Evaluate,3,4.539,s9.ls.1,False,hard
+Q0649,"Critique this reasoning: ""individual animals evolve new traits because they need them."" Is it correct? Defend your decision with evidence about natural selection and adaptation.",Science,9,S9.LS.1,Evaluate,3,4.837,,False,hard
+Q0650,"Compose a short explanation, with a diagram you invent, that connects natural selection to natural selection and adaptation.",Science,9,S9.LS.1,Create,4,6.29,,False,hard
+Q0651,What is the greenhouse gas? Choose the correct description.,Science,9,S9.ES.1,Remember,1,0.979,S8.PS.1,False,easy
+Q0652,Define the term 'global warming'.,Science,9,S9.ES.1,Remember,1,1.41,s9.es.1,False,easy
+Q0653,Explain in your own words why greenhouse gases absorb heat radiated from Earth's surface.,Science,9,S9.ES.1,Understand,1,2.177,Gr9 greenhouse,False,easy
+Q0654,Paraphrase the idea that greenhouse gases absorb heat radiated from Earth's surface.,Science,9,S9.ES.1,Understand,1,2.351,,False,medium
+Q0655,Summarize how greenhouse effect and human impact on climate works in two or three sentences.,Science,9,S9.ES.1,Understand,1,1.902,,False,easy
+Q0656,Describe what fossil fuel means when working with greenhouse effect and human impact on climate.,Science,9,S9.ES.1,Understand,1,2.18,,False,easy
+Q0657,"A household uses 379 kWh of electricity per month, and each kWh emits about 0.6 kg of carbon dioxide. Estimate the yearly carbon footprint.",Science,9,S9.ES.1,Apply,3,4.788,S9.ES.1,False,hard
+Q0658,"Describe the steps and find the answer: A household uses 711 kWh of electricity per month, and each kWh emits about 0.6 kg of carbon dioxide. Estimate the yearly carbon footprint.",Science,9,S9.ES.1,Apply,3,3.87,ES.1,False,hard
+Q0659,atmospheric carbon dioxide rose from 321 ppm to 408 ppm over 58 years. Find the average increase per year and relate it to fossil fuel emissions. Show your work.,Science,9,S9.ES.1,Apply,2,3.201,,False,medium
+Q0660,Describe the steps and find the answer: Atmospheric carbon dioxide rose from 340 ppm to 415 ppm over 65 years. Find the average increase per year and relate it to fossil fuel emissions.,Science,9,S9.ES.1,Apply,2,3.558,S9.ES.1,False,medium
+Q0661,"Explain how you would solve this, then solve it: Atmospheric carbon dioxide rose from 324 ppm to 403 ppm over 59 years. Find the average increase per year and relate it to fossil fuel emissions.",Science,9,S9.ES.1,Apply,2,3.838,,False,hard
+Q0662,Use what you know about greenhouse effect and human impact on climate to solve: Atmospheric carbon dioxide rose from 337 ppm to 427 ppm over 55 years. Find the average increase per year and relate it to fossil fuel emissions.,Science,9,S9.ES.1,Apply,2,4.217,,False,hard
+Q0663,"A household uses 284 kWh of electricity per month, and each kWh emits about 0.4 kg of carbon dioxide. Estimate the yearly carbon footprint.",Science,9,S9.ES.1,Apply,3,4.602,s9.es.1,False,hard
+Q0664,"Explain how you would solve this, then solve it: Atmospheric carbon dioxide rose from 319 ppm to 395 ppm over 57 years. Find the average increase per year and relate it to fossil fuel emissions.",Science,9,S9.ES.1,Apply,2,3.678,S9.ES.1,False,medium
+Q0665,Differentiate between greenhouse gas and fossil fuel using an example of each.,Science,9,S9.ES.1,Analyze,2,3.914,,False,hard
+Q0666,"A student answered this problem: ""Atmospheric carbon dioxide rose from 339 ppm to 410 ppm over 60 years. Find the average increase per year and relate it to fossil fuel emissions."" The student's work skipped a step. Examine the work and identify where the reasoning breaks down.",Science,9,S9.ES.1,Analyze,4,6.547,,False,hard
+Q0667,"What pattern do you notice when you examine several examples of fossil fuel? Break the problem into parts: A household uses 880 kWh of electricity per month, and each kWh emits about 0.5 kg of carbon dioxide. Estimate the yearly carbon footprint.",Science,9,S9.ES.1,Analyze,5,6.282,S9.ES.1,False,hard
+Q0668,Assess the statement: 'the greenhouse effect is entirely harmful'. Support your evaluation with an example.,Science,9,S9.ES.1,Evaluate,3,5.801,S9.ES.1,False,hard
+Q0669,Decide whether this conclusion is valid and argue your position: the greenhouse effect is entirely harmful.,Science,9,S9.ES.1,Evaluate,3,4.888,,False,hard
+Q0670,Suppose you had to teach carbon footprint with only everyday objects. Describe the activity you would make up.,Science,9,S9.ES.1,Create,4,5.986,,False,hard
+Q0671,Suppose you had to teach global warming with only everyday objects. Describe the activity you would make up.,Science,9,S9.ES.1,Create,4,5.842,,False,hard
+Q0672,Develop a method to check answers for problems about greenhouse effect and human impact on climate and produce one worked example.,Science,9,S9.ES.1,Create,4,6.528,s9.es.1,False,hard

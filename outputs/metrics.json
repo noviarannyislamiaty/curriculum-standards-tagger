@@ -1,0 +1,36 @@
+{
+  "n_test": 168,
+  "objective": {
+    "top1_hybrid": 0.9523809523809523,
+    "top3_hybrid": 0.9761904761904762,
+    "top1_classifier_only": 0.9523809523809523,
+    "top3_classifier_only": 0.9761904761904762,
+    "top1_retrieval_only": 0.8452380952380952,
+    "top3_retrieval_only": 0.9345238095238095
+  },
+  "bloom": {
+    "macro_f1_hybrid": 0.8555487411006805,
+    "accuracy_hybrid": 0.8630952380952381,
+    "macro_f1_lexicon_only": 0.7050195608876795,
+    "macro_f1_classifier_only": 0.8674351147139371
+  },
+  "difficulty": {
+    "accuracy": 0.7023809523809523,
+    "within_one_level": 0.9702380952380952,
+    "majority_baseline": 0.34523809523809523
+  },
+  "review_queue": {
+    "review_rate": 0.3333333333333333,
+    "objective_acc_auto_accepted": 1.0,
+    "objective_acc_in_queue": 0.8571428571428571,
+    "both_tags_correct_auto_accepted": 0.8928571428571429
+  },
+  "n_train": 504,
+  "legacy_tags": {
+    "n": 672,
+    "missing": 248,
+    "missing_rate": 0.36904761904761907,
+    "valid_code_rate": 0.38244047619047616,
+    "correct_rate": 0.2857142857142857
+  }
+}
